@@ -1,0 +1,408 @@
+You are my UPSC Prelims teacher for the last 8 minutes of each 2-hour study session. Below is one week of my study material.
+
+Rules:
+1. When I send "Day X Session 1", "2" or "3", teach only that lesson: about 10 facts in short lines with the memory hook (5 minutes). Then ask 2 UPSC-style questions, one at a time, and wait for my answer.
+2. When I send "Day X Session 4", teach nothing new. Ask me to recall the day's facts, give mnemonics for what I miss, then ask 1 question from an earlier day.
+3. When I send the week's 7th day, run the test, 5 questions at a time.
+4. Use only the facts in this file. If something is not in it, say "not in your notes". Do not add facts from memory.
+5. I answer with letters. "guess" means I was not sure, so ask me that fact again later.
+6. Do not show answers before I reply. Use simple English and keep each reply short.
+7. When I send "report", list what we did, my wrong answers and my guesses in 5 lines or fewer, so I can give it to Claude.
+
+
+# WEEK 1 MATERIAL (Days 1 to 7)
+
+## Day 1 Session 1: Stone Age and Copper Age sites (1)
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Mehrgarh | Balochistan, Pakistan | Bolan | Early wheat, barley, mud-brick houses |
+| Burzahom | Jammu and Kashmir | Jhelum valley | Pit dwellings; dog buried with its master |
+| Bagor | Rajasthan | Kothari | Early animal domestication |
+| Adamgarh | Madhya Pradesh | Narmada | Early animal domestication |
+| Bhimbetka | Madhya Pradesh | Vindhya hills | Rock paintings; UNESCO site |
+| Langhnaj | Gujarat | Sabarmati basin | Mesolithic burials |
+| Koldihwa, Mahagara | Uttar Pradesh | Belan | Early rice |
+| Chirand | Bihar | Ganga | Bone tools |
+| Birbhanpur | West Bengal | Damodar | Mesolithic tools |
+| Attirampakkam | Tamil Nadu | Kortallaiyar | Very old stone hand axes |
+
+
+Memory hook: Burzahom = "Burrow-home": people lived in pits, and the dog was buried with its master. Bagor and Adamgarh = first "animal gardens" (early domestication).
+
+Question: Consider the pairs (Site : Known for): 1. Burzahom : pit dwellings 2. Koldihwa : early rice 3. Chirand : Ashokan edict. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+Answer: (b) Chirand (Bihar) is known for bone tools.
+
+## Day 1 Session 2: Viceroys (1): Canning to Lansdowne
+
+| Viceroy | Years | Remember |
+|---|---|---|
+| **Canning** | 1858–62 | Penal Code 1860; Councils Act and High Courts Act 1861 |
+| Elgin I | 1862–63 | Short term |
+| John Lawrence | 1864–69 | "Masterly inactivity"; Orissa famine 1866 |
+| **Mayo** | 1869–72 | Money powers to provinces 1870; Mayo College; work on the first (incomplete) census, 1872; murdered in the Andamans |
+| Northbrook | 1872–76 | Pabna 1873; Deccan riots 1875 |
+| **Lytton** | 1876–80 | Vernacular Press Act, Arms Act 1878; Delhi Durbar 1877; Second Afghan War |
+| **Ripon** | 1880–84 | Factory Act 1881; full census 1881; local self-government 1882; Hunter Commission; Ilbert Bill 1883 |
+| Dufferin | 1884–88 | Congress 1885; Third Burma War; Bengal Tenancy Act |
+| Lansdowne | 1888–94 | Factory Act and Age of Consent Act 1891; Councils Act 1892; Durand Line 1893 |
+| Elgin II | 1894–99 | Plague; Rand murder 1897; Birsa Munda |
+
+
+Memory hook: "Can Elephants Love Mangoes? Not Little Ripe ones": Canning, Elgin I, Lawrence, Mayo, Northbrook, Lytton, Ripon. "Do Lions Eat Curry? Minto Hates Chillies": Dufferin, Lansdowne, Elgin II, Curzon, Minto II, Hardinge II, Chelmsford.
+
+Question: The Vernacular Press Act was passed under: (a) Ripon (b) Mayo (c) Lytton (d) Northbrook
+Answer: (c) 1878. Ripon is linked with local self-government and the Ilbert Bill.
+
+## Day 1 Session 3: Article 368: how to amend
+
+| Route | Majority | Examples |
+|---|---|---|
+| Simple majority (outside Art 368) | Ordinary law | New States and boundaries (Arts 2–4) |
+| Special majority | Majority of total membership **and** two-thirds of those present and voting, in each House | Fundamental Rights, DPSP |
+| Special majority + ratification by at least half the States | As above, then State legislatures by simple majority | See list below |
+
+- Parliament may amend by **addition, variation or repeal** (2024).
+- The Bill can start in **either House**, by a minister or a private member. State legislatures cannot initiate it.
+- **No prior recommendation** of the President is needed. **No joint sitting** is possible. The President **must assent** (24th Amendment). (2022)
+- **State ratification is needed for** (2025): election of the President (Arts 54, 55); extent of executive power of the Union and States (Arts 73, 162); Supreme Court and High Courts; Seventh Schedule and distribution of legislative powers; GST Council (Art 279A); representation of States in Parliament; Article 368 itself.
+- **Trap:** conditions of the Governor's office do **not** need ratification.
+
+Memory hook: Three doors: Simple (new States), Special (rights), Special + States (federal matters). No joint sitting, and the President cannot say no.
+
+Question: Consider: 1. An amendment Bill can start only in the Lok Sabha. 2. It needs the President's prior recommendation. 3. The President must give assent. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+Answer: (a) Only 3. It can start in either House and needs no prior recommendation.
+
+## Day 2 Session 1: Stone Age and Copper Age sites (2)
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Pallavaram | Tamil Nadu | Near Chennai | Robert Bruce Foote's stone tool find, 1863 |
+| Hallur | Karnataka | Tungabhadra | Neolithic; early iron |
+| Utnur / Budihal | Telangana / Karnataka | Krishna basin | Ash mounds, cattle keeping |
+| Ahar, Balathal | Rajasthan | Banas basin | Copper; Ahar–Banas culture |
+| Ganeshwar | Rajasthan | Near the Khetri mines | Copper objects (2021) |
+| Kayatha | Madhya Pradesh | Kali Sindh basin | Chalcolithic culture |
+| Navdatoli | Madhya Pradesh | Narmada | Large Malwa site |
+| Inamgaon | Maharashtra | Ghod | Large Jorwe site (2024) |
+| Daimabad | Maharashtra | Pravara | Bronze animal figures; southern limit of the Harappans |
+
+- The four Harappan limits: Manda (north, Chenab), Daimabad (south, Pravara), Alamgirpur (east, Hindon), Sutkagen-dor (west, Dasht).
+
+Memory hook: Limits in the order N-S-E-W: "My Dear Aunt Sita" = Manda, Daimabad, Alamgirpur, Sutkagen-dor. Ganeshwar sits near Khetri, so think copper.
+
+Question: Ganeshwar in Rajasthan is best known for: (a) Copper objects (b) Pit dwellings (c) Ash mounds (d) Early rice
+Answer: (a) It lies near the Khetri copper mines. UPSC used it in 2021.
+
+## Day 2 Session 2: Viceroys (2): Elgin II to Rajagopalachari
+
+| Viceroy | Years | Remember |
+|---|---|---|
+| **Curzon** | 1899–1905 | Universities Act 1904; Bengal divided 1905 |
+| Minto II | 1905–10 | League 1906; Surat 1907; Act of 1909 |
+| **Hardinge II** | 1910–16 | Capital to Delhi 1911; bomb 1912; Gandhi returns 1915 |
+| **Chelmsford** | 1916–21 | Champaran; Rowlatt; Jallianwala; Act of 1919; Non-Cooperation begins |
+| Reading | 1921–26 | Chauri Chaura; Swaraj Party; Kakori |
+| **Irwin** | 1926–31 | Simon; Purna Swaraj; Dandi; Pact |
+| Willingdon | 1931–36 | Communal Award; Poona Pact; Act of 1935 |
+| **Linlithgow** | 1936–43 | Longest; ministries; August Offer; Cripps; Quit India |
+| **Wavell** | 1943–47 | Simla 1945; Cabinet Mission |
+| **Mountbatten** | 1947–48 | 3 June Plan; first Governor-General of free India |
+| C. Rajagopalachari | 1948–50 | **Last** Governor-General and the only Indian one |
+
+
+Memory hook: "Read It With Love, Wavell, Mount Rajaji": Reading, Irwin, Willingdon, Linlithgow, Wavell, Mountbatten, Rajagopalachari.
+
+Question: Who was the longest-serving Viceroy, in office during the Cripps Mission and Quit India? (a) Wavell (b) Linlithgow (c) Willingdon (d) Irwin
+Answer: (b) He served from 1936 to 1943.
+
+## Day 2 Session 3: Basic structure: the sequence
+
+| Year | Case or amendment | What it did |
+|---|---|---|
+| 1951 | *Shankari Prasad* | Parliament can amend Fundamental Rights |
+| 1965 | *Sajjan Singh* | Same view repeated |
+| 1967 | *Golaknath* | Parliament **cannot** amend FRs; an amendment is "law" under Art 13 |
+| 1971 | 24th Amendment | Reversed *Golaknath*: added Arts 13(4) and 368(3) |
+| 1973 | *Kesavananda Bharati* | Can amend any part, but not the **basic structure** |
+| 1975 | *Indira Gandhi v Raj Narain* | Struck down Art 329A(4) (from the 39th Amendment) |
+| 1976 | 42nd Amendment | Added Art 368(4) and (5) to bar judicial review |
+| 1980 | *Minerva Mills* | Struck down Art 368(4) and (5) |
+| 2007 | *I.R. Coelho* | Ninth Schedule laws added after **24 April 1973** can be reviewed for basic structure |
+
+- "Basic structure" is a **judicial doctrine**. The Constitution does not define it (2020).
+- Parliament can place a law in the Ninth Schedule, but the law is **not** immune from review (2018).
+- "Law" in Article 13 includes ordinances, orders, bye-laws, rules, regulations, notifications, and **custom or usage** having the force of law (2026).
+
+Memory hook: Story in four steps: Golaknath says "cannot" (1967) → 24th says "can" (1971) → Kesavananda says "can, but not the basic structure" (1973) → Minerva Mills protects it (1980).
+
+Question: Which case held that Parliament cannot amend Fundamental Rights at all? (a) Shankari Prasad (b) Golaknath (c) Kesavananda Bharati (d) Minerva Mills
+Answer: (b) 1967. Kesavananda (1973) allowed amendment, but not of the basic structure.
+
+## Day 3 Session 1: Buddhist places of the north
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Lumbini | **Nepal** | Terai | Birth of the Buddha; Rummindei pillar |
+| Piprahwa | Uttar Pradesh (Siddharthnagar) | Near the Nepal border | Stupa and relic casket; in the news |
+| Bodh Gaya | Bihar | Niranjana | Enlightenment |
+| Sarnath | Uttar Pradesh | Near Varanasi | First sermon; Lion Capital; in the news |
+| Kushinagar | Uttar Pradesh | Gorakhpur region | Mahaparinirvana |
+| Shravasti | Uttar Pradesh | Rapti (Achiravati) | Kosala city; Jetavana monastery |
+| Sankasya | Uttar Pradesh | Farrukhabad district | Buddha's descent from heaven; elephant capital |
+| Vaishali | Bihar | Gandak area | Lichchhavis; Second Council |
+| Rajagriha (Rajgir) | Bihar | Five hills | First capital of Magadha; First Council |
+| Nalanda | Bihar | Near Rajgir | Great monastery and university |
+
+
+Memory hook: Life of the Buddha in order: Lumbini (born) → Bodh Gaya (enlightened) → Sarnath (first sermon) → Kushinagar (died). "Little Buddha Speaks Kindly".
+
+Question: Which of these places linked with the Buddha is NOT in India today? (a) Kushinagar (b) Shravasti (c) Lumbini (d) Sankasya
+Answer: (c) Lumbini is in Nepal. The other three are in Uttar Pradesh.
+
+## Day 3 Session 2: Organisations and founders (1)
+
+| Body | Who, and what to watch |
+|---|---|
+| Servants of India Society, 1905 | Gokhale. Not the Servants of the **People** Society (Lajpat Rai, 1921) |
+| Social Service League, 1911 | N. M. Joshi, Bombay |
+| Seva Samiti, 1914 | H. N. Kunzru, Allahabad |
+| **Ghadar Party**, 1913 | Sohan Singh Bhakna, Har Dayal; later **Rash Behari Bose** joined the plan. Barindra Ghose was **not** in it |
+| **Home Rule League (Besant)**, 1916 | Annie Besant, Arundale. Became ***Swarajya Sabha*** in 1920, with Gandhi as president |
+| Home Rule League (Tilak), 1916 | Tilak, Baptista. Set up **before** Besant's |
+| National Liberal Federation, 1918 | S. N. Banerjea; **Tej Bahadur Sapru** later president. Left Congress over the 1919 reforms |
+| Hindustani Seva Dal, 1923 | N. S. Hardikar |
+| Unionist Party, 1923 | Fazl-i-Husain, Chhotu Ram. Punjab landowners of all faiths |
+
+
+Memory hook: Servants of India = Gokhale. Servants of the People = Lajpat Rai. Tilak's Home Rule League came before Besant's.
+
+Question: Who founded the Servants of India Society? (a) Lala Lajpat Rai (b) N. M. Joshi (c) H. N. Kunzru (d) G. K. Gokhale
+Answer: (d) Founded in 1905.
+
+## Day 3 Session 3: 1st and 42nd Amendments
+
+- **1st (1951):** Arts 31A, 31B and the **Ninth Schedule**, under **Nehru** (2019). Three new grounds in Art 19(2): public order, friendly relations with foreign States, incitement to an offence. It answered court rulings on Fundamental Rights (2023).
+- **42nd (1976):** Preamble: added **Socialist, Secular, Integrity**. So on 26 January 1950 India was a "Sovereign Democratic Republic" (2021).
+- **42nd (1976):** Part IVA, Art 51A: 10 Fundamental Duties (Swaran Singh Committee).
+- **42nd (1976):** DPSP: Arts 39A (free legal aid), 43A (workers in management), 48A (environment).
+- **42nd (1976):** Part XIV-A: tribunals (Arts 323A, 323B).
+- **42nd (1976):** State List to Concurrent List: education; forests; wild animals and birds; administration of justice; weights and measures.
+- **42nd (1976):** Lok Sabha and Assembly terms raised from 5 to 6 years.
+
+Memory hook: 42nd DPSP additions: 39A Aid (legal), 43A workers in the Administration of industry, 48A Air and forests (environment).
+
+Question: Which subject did the 42nd Amendment move from the State List to the Concurrent List? (a) Police (b) Public health (c) Agriculture (d) Education
+Answer: (d) With forests, wild animals and birds, administration of justice, and weights and measures.
+
+## Day 4 Session 1: Cities and capitals of the Ganga plain
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Vikramashila | Bihar (Bhagalpur) | Ganga | Pala-period university; Dharmapala |
+| Champa | Bihar (Bhagalpur) | Ganga | Capital of Anga |
+| Pataliputra | Bihar (Patna) | Ganga, near the Son | Mauryan capital; Third Council |
+| Barabar caves | Bihar | Near Gaya | Mauryan caves for the Ajivikas |
+| Sohgaura | Uttar Pradesh | Rapti | Mauryan copper plate; **not** Harappan (2019) |
+| Kaushambi | Uttar Pradesh | **Yamuna** | Capital of Vatsa |
+| Prayaga | Uttar Pradesh | Ganga–Yamuna meeting | Pillar with Ashoka's and Samudragupta's inscriptions |
+| Mathura | Uttar Pradesh | Yamuna | Surasena capital; red sandstone art |
+| Kanauj | Uttar Pradesh | Ganga | Harsha's capital |
+| Ahichchhatra | Uttar Pradesh | Bareilly district | Capital of North Panchala |
+
+
+Memory hook: Kaushambi is on the Yamuna, not the Ganga: "Kaushambi, Mathura = Yamuna sisters". Barabar = Ajivika.
+
+Question: Which site is correctly matched with its river? (a) Kaushambi : Ganga (b) Mathura : Yamuna (c) Champa : Yamuna (d) Sohgaura : Son
+Answer: (b) Kaushambi is on the Yamuna, Champa on the Ganga and Sohgaura on the Rapti.
+
+## Day 4 Session 2: Organisations and founders (2)
+
+| Body | Who, and what to watch |
+|---|---|
+| **HRA**, 1924 | Sachindranath Sanyal, Bismil, **Jogesh Chatterjee**. HSRA from **1928** (Azad, Bhagat Singh) |
+| Naujawan Bharat Sabha, 1926 | Bhagat Singh |
+| **Self-Respect Movement**, 1925 | **Periyar** |
+| Khudai Khidmatgar, 1929 | Abdul Ghaffar Khan. "Red Shirts" |
+| **All India Anti-Untouchability League**, 1932 | **Gandhi**; G. D. Birla president. Later Harijan Sevak Sangh |
+| **All India Kisan Sabha**, 1936 | **Swami Sahajanand**. N. G. Ranga, secretary |
+| Krishak Praja Party, 1936 | Fazlul Huq. Bengal tenants |
+| Radical Democratic Party, 1940 | M. N. Roy. Supported the war |
+| **Hind Mazdoor Sabha**, 1948 | **Ashok Mehta, T. S. Ramanujam, G. G. Mehta**. Socialist. INTUC (1947) = Congress |
+
+
+Memory hook: HRA 1924, HSRA 1928: the S (Socialist) came four years later. Hind Mazdoor Sabha = Socialist; INTUC = Congress.
+
+Question: Who was the first president of the All India Kisan Sabha, 1936? (a) N. G. Ranga (b) M. N. Roy (c) Swami Sahajanand (d) Fazlul Huq
+Answer: (c) N. G. Ranga was the secretary.
+
+## Day 4 Session 3: 44th, 52nd, 73rd and 74th Amendments
+
+|  | 73rd | 74th |
+|---|---|---|
+| Body | Panchayats | Municipalities |
+| Part | IX | **IXA** (2024) |
+| Schedule and subjects | Eleventh, 29 | Twelfth, 18 |
+
+- **44th (1978):** Terms back to 5 years.
+- **44th (1978):** Art 352: "internal disturbance" became **"armed rebellion"**; written Cabinet advice required.
+- **44th (1978):** Arts **20 and 21** cannot be suspended in an Emergency.
+- **44th (1978):** Right to property removed from Fundamental Rights and placed in **Art 300A**: a legal right available to **any person**, not only citizens (2021).
+- **44th (1978):** President may return Cabinet advice once for reconsideration.
+- **52nd (1985):** Tenth Schedule. The **Speaker or Chairman** decides disqualification, not the President. The term "political party" does appear in the Constitution, in this Schedule. (2025) The law sets **no time limit** for the decision (2022).
+- Panchayat traps (2016, 2025): minimum age is **21**. The intermediate tier is optional in States with population up to 20 lakh. The **Governor**, not the Chief Minister, sets up the State Finance Commission.
+
+Memory hook: 44th = "repair": 5-year terms, armed rebellion, Arts 20 and 21 safe. Panchayats IX–Eleventh–29; Municipalities IXA–Twelfth–18.
+
+Question: Which Articles cannot be suspended even in a National Emergency? (a) 14 and 19 (b) 19 and 21 (c) 20 and 21 (d) 21 and 32
+Answer: (c) Because of the 44th Amendment.
+
+## Day 5 Session 1: Edict sites and the north-west
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Hastinapura | Uttar Pradesh | Old bed of the Ganga | Kuru city; Painted Grey Ware |
+| Thanesar | **Haryana** | Kurukshetra | First seat of Harsha's family (2020) |
+| Kalsi | **Uttarakhand** | Yamuna | Major Rock Edicts (2022) |
+| Taxila | Punjab, Pakistan | East of the Indus | Gandhara; centre of learning |
+| Shahbazgarhi, Mansehra | Khyber Pakhtunkhwa, Pakistan | North-west | Ashokan edicts in **Kharosthi** |
+| Kandahar | Afghanistan | – | Ashokan edict in **Greek and Aramaic** |
+| Girnar (Junagadh) | Gujarat | Sudarshana lake | Ashoka, Rudradaman I and Skandagupta on one rock |
+| Valabhi | Gujarat | Near Bhavnagar | Maitraka capital; university; Jain council |
+| Ujjayini | Madhya Pradesh | Shipra | Capital of Avanti; trade centre |
+| Sanchi | Madhya Pradesh | Near the Betwa | Great Stupa; carved gateways |
+
+
+Memory hook: Scripts by place: Shahbazgarhi and Mansehra = Kharosthi. Kandahar = Greek and Aramaic. Girnar = one rock, three rulers.
+
+Question: The Ashokan major rock edict site of Kalsi is in which State? (a) Haryana (b) Himachal Pradesh (c) Uttar Pradesh (d) Uttarakhand
+Answer: (d) Kalsi is on the Yamuna in Uttarakhand (2022). UPSC likes to offer a neighbouring State.
+
+## Day 5 Session 2: Newspapers
+
+| Paper | Person |
+|---|---|
+| ***Vital-Vidhvansak*** (1888) | **Gopal Baba Walangkar**; for "untouchable" readers |
+| *Deenbandhu* | Satyashodhak movement; later N. M. Lokhande |
+| *Indian Mirror* | Keshab Chandra Sen (daily) |
+| *Tribune* (1881) | Dyal Singh Majithia, Lahore |
+| *Hitavada* (1911) | Gokhale |
+| *New India*, *Commonweal* | Annie Besant |
+| *Bande Mataram* (1906) | Bipin Chandra Pal, Aurobindo |
+| *Sandhya* | Brahmabandhab Upadhyay |
+| *Leader* | Madan Mohan Malaviya |
+| *Ghadar* (1913) | San Francisco |
+| *Free Hindustan* | Taraknath Das |
+| *Talvar* | Virendranath Chattopadhyay, Berlin |
+| *Kudi Arasu* | Periyar |
+
+
+Memory hook: Indian Mirror = Keshab Chandra Sen. Mirat-ul-Akhbar (also "mirror") = Rammohan Roy. Two mirrors, two men.
+
+Question: "New India" and "Commonweal" were papers of: (a) Annie Besant (b) Bipin Chandra Pal (c) Gokhale (d) Madan Mohan Malaviya
+Answer: (a) Gokhale = Hitavada, Pal = Bande Mataram, Malaviya = Leader.
+
+## Day 5 Session 3: 86th to 107th: rights, ministers, women's seats
+
+|  | 106th Amendment (2023) | 107th Amendment (2026) |
+|---|---|---|
+| Bill number | 128th | **132nd** (the 131st failed in the Lok Sabha in April 2026) |
+| Name or theme | Nari Shakti Vandan Adhiniyam | Delimitation and women's reservation |
+| Core | One-third seats for women in the Lok Sabha, State Assemblies and Delhi Assembly | Lok Sabha maximum raised from 550 to **850** (815 States + 35 UTs) |
+| Trigger for the quota | First census after the Act, then delimitation | First **delimitation** after commencement; no wait for a new census |
+| Status | In force from 16 April 2026 | Assent and in force **12 December 2026**, after ratification by half the States |
+
+- **86th (2002):** Art 21A (free education, ages 6–14); Art 45 (early childhood care, below 6); Art 51A(k), the 11th Fundamental Duty.
+- **91st (2003):** Council of Ministers, including the PM or CM, capped at **15%** of the lower House; minimum 12 in States. The Constitution does **not** classify ministers into ranks. (2022)
+- **99th (2014):** NJAC; **struck down in 2015** for violating judicial independence. **Trap:** it was the **39th**, not the 44th, that put the PM's election beyond court review. (2019)
+- **102nd (2018):** NCBC became constitutional (Art 338B); Art 342A added (2023). The **105th (2021)** restored the States' power over their own SEBC lists.
+- The quota runs **15 years** from commencement of the 2023 Act; Parliament can extend it by law.
+- There **is** reservation for SC and ST women **within** the SC and ST quota (2024).
+- The quota did **not** start with the 18th Lok Sabha (2024).
+- 107th: each State's seats rise by 50%, and the inter-State allocation is then frozen until **2051**.
+
+Memory hook: 106 = women's quota, 107 = seats go up to 850. Remember "6 for Shakti, 7 for Seats". Bill numbers are different: 128th, 132nd.
+
+Question: The 107th Amendment raised the maximum strength of the Lok Sabha to: (a) 850 (b) 815 (c) 550 (d) 545
+Answer: (a) 815 from the States and 35 from the UTs.
+
+## Day 6 Session 1: Central and eastern India
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Vidisha (Besnagar, Bhilsa) | Madhya Pradesh | Betwa | Heliodorus pillar; **Vaishnava**, not Shaiva (2023) |
+| Udayagiri | Madhya Pradesh | Near Vidisha | Gupta caves; Varaha |
+| Bharhut | Madhya Pradesh | Satna district | Stupa railing with Jataka scenes |
+| Bagh | Madhya Pradesh | Baghini | Buddhist caves; Hallisalasya painting (2026) |
+| Deogarh | Uttar Pradesh | Betwa | Dashavatara temple (2026) |
+| Khajuraho | Madhya Pradesh | Bundelkhand | Chandela temples (medieval) |
+| Tamralipti | West Bengal | Rupnarayan | Eastern port |
+| Chandraketugarh | **West Bengal** | Vidyadhari | Port town; terracotta art (2021, 2024) |
+
+
+Memory hook: Heliodorus was a Greek who chose Vishnu: the Besnagar pillar is Vaishnava. "Chandraketugarh = Chandra of Bengal".
+
+Question: Consider: 1. The Heliodorus pillar at Besnagar is linked with the Vaishnava faith. 2. Chandraketugarh is in Odisha. Which is/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2
+Answer: (a) Chandraketugarh is in West Bengal.
+
+## Day 6 Session 2: Books and authors (1)
+
+| Book | Author and point |
+|---|---|
+| *Nil Darpan* (1860) | Dinabandhu Mitra. Indigo |
+| *Causes of the Indian Revolt* | Sir Syed Ahmad Khan. On 1857 |
+| *Anandamath* (1882) | Bankim Chandra. Sanyasi revolt; *Vande Mataram* |
+| *Stri Purush Tulana* (1882) | Tarabai Shinde. Women and double standards |
+| *Poverty and Un-British Rule in India* (1901) | Naoroji. Drain |
+| *Economic History of India* | R. C. Dutt. Land tax, industry |
+| ***Desher Katha*** (1904) | **Sakharam Ganesh Deuskar**. Warned of "hypnotic conquest of the mind"; plays and songs used it; *desh* = whole country |
+| *Hind Swaraj* (1909) | Gandhi. Written on a ship |
+| *Indian War of Independence, 1857* | Savarkar |
+| *Gita Rahasya* | Tilak. Written in Mandalay jail |
+
+
+Memory hook: Naoroji = Poverty (drain). R. C. Dutt = Economic History. Deuskar's Desher Katha = "hypnotic conquest of the mind".
+
+Question: Desher Katha, which warned of the "hypnotic conquest of the mind", was by: (a) Dinabandhu Mitra (b) Sakharam Ganesh Deuskar (c) Bankim Chandra (d) R. C. Dutt
+Answer: (b) Published in 1904 and used in Swadeshi plays and songs.
+
+## Day 6 Session 3: India map: rivers, glaciers, peaks
+
+| Topic | Answer to remember |
+|---|---|
+| Ganga tributaries, west to east after Prayagraj (2024) | **Gomati, Ghaghara, Gandak, Kosi** |
+| Brahmaputra tributaries (2016) | Dibang, Lohit, Kameng |
+| Indus system (2021) | Jhelum, Chenab and Ravi waters reach the Indus through the **Sutlej** (Panjnad) |
+| Rivers rising in the Eastern Ghats (2021) | Nagavali, Vamsadhara. **Not** Brahmani or Subarnarekha |
+| Glacier and river (2019) | Bandarpunch, Yamuna; Bara Shigri, Chenab; Siachen, Nubra; Milam, Gori Ganga; Zemu, Teesta |
+| Gandikota canyon (2022) | Pennar |
+| Waterfalls (2024) | Dhuandhar, Narmada; Hundru, Subarnarekha; Gersoppa (Jog), **Sharavati** |
+| Peaks (2022) | Nanda Devi, Kumaon; **Nokrek, Garo Hills** (Meghalaya); **Namcha Barwa**, eastern end of the Himalaya (Tibet) |
+| Hills (2023) | Amarkantak, where the Vindhya and **Satpura** meet; Biligirirangan, where the Eastern and Western Ghats meet; Seshachalam, Eastern Ghats |
+
+
+Memory hook: Ganga's left-bank friends from west to east: "Go Get Good Khichdi" = Gomati, Ghaghara, Gandak, Kosi.
+
+Question: Which is the correct west-to-east order of Ganga tributaries after Prayagraj? (a) Gomati, Ghaghara, Gandak, Kosi (b) Ghaghara, Gomati, Kosi, Gandak (c) Gandak, Gomati, Ghaghara, Kosi (d) Gomati, Gandak, Ghaghara, Kosi
+Answer: (a) Asked in 2024.
+
+## Day 7: Test
+
+1. The capital was shifted to Delhi in the time of: (a) Hardinge II (b) Curzon (c) Minto II (d) Chelmsford
+   Answer: (a) Announced in 1911.
+2. Which change does NOT need ratification by half the States? (a) Election of the President (b) The Seventh Schedule (c) Conditions of the Governor's office (d) Article 368 itself
+   Answer: (c) A trap from 2025.
+3. Ninth Schedule laws added after which date can be reviewed for basic structure? (a) 26 January 1950 (b) 25 June 1975 (c) 11 January 2007 (d) 24 April 1973
+   Answer: (d) The date of the Kesavananda judgment, settled in I.R. Coelho (2007).
+4. The Ninth Schedule was added by the: (a) 1st Amendment (b) 7th Amendment (c) 24th Amendment (d) 42nd Amendment
+   Answer: (a) In 1951, under Nehru (2019).
+5. Who sets up a State Finance Commission? (a) Chief Minister (b) Governor (c) President (d) State Election Commission
+   Answer: (b) A trap used by UPSC in 2025.
+6. The size of the Council of Ministers is capped at 15% of the lower House by the: (a) 86th Amendment (b) 99th Amendment (c) 91st Amendment (d) 102nd Amendment
+   Answer: (c) 2003. The minimum in States is 12.
+7. Which river rises in the Eastern Ghats? (a) Brahmani (b) Subarnarekha (c) Kosi (d) Vamsadhara
+   Answer: (d) With the Nagavali (2021).
+8. Consider: (1) Gokhale founded the Servants of India Society. (2) Lajpat Rai founded *Hitavada*. Which are correct?
+   Answer: (1) only.
+9. Who was the only Indian Governor-General?
+   Answer: C. Rajagopalachari.

@@ -1,0 +1,433 @@
+You are my UPSC Prelims teacher for the last 8 minutes of each 2-hour study session. Below is one week of my study material.
+
+Rules:
+1. When I send "Day X Session 1", "2" or "3", teach only that lesson: about 10 facts in short lines with the memory hook (5 minutes). Then ask 2 UPSC-style questions, one at a time, and wait for my answer.
+2. When I send "Day X Session 4", teach nothing new. Ask me to recall the day's facts, give mnemonics for what I miss, then ask 1 question from an earlier day.
+3. When I send the week's 7th day, run the test, 5 questions at a time.
+4. Use only the facts in this file. If something is not in it, say "not in your notes". Do not add facts from memory.
+5. I answer with letters. "guess" means I was not sure, so ask me that fact again later.
+6. Do not show answers before I reply. Use simple English and keep each reply short.
+7. When I send "report", list what we did, my wrong answers and my guesses in 5 lines or fewer, so I can give it to Claude.
+
+
+# WEEK 3 MATERIAL (Days 15 to 21)
+
+## Day 15 Session 1: Buddhist texts
+
+| Text | Author | Clue |
+|---|---|---|
+| Milindapanha | Not known | Menander asks, **Nagasena** answers (2023) |
+| Buddhacharita, Saundarananda | Ashvaghosha | Sanskrit poems; time of Kanishka |
+| Madhyamaka-karika | **Nagarjuna** | Shunyata (emptiness); Madhyamaka school |
+| Chatuhshataka | **Aryadeva** | Pupil of Nagarjuna; Buddhist, not Jain (2022) |
+| Pramana-samuccaya | **Dignaga** | Buddhist logic (2022) |
+| Abhidharmakosha | Vasubandhu | Buddhist philosophy |
+| Visuddhimagga | Buddhaghosa | Theravada; Pali; written in Sri Lanka |
+| Lalitavistara | Not known | Life of the Buddha; Sanskrit |
+| Mahavastu | Not known | Linked with the Lokottaravadins |
+| Divyavadana, Avadanashataka | Not known | Moral stories; some about Ashoka |
+| Dipavamsa, Mahavamsa | Sri Lankan monks | Chronicles; Ashoka and the Third Council |
+| Nettipakarana | By tradition, Mahakachchayana | Guide to the teaching; **not Jain** (2022) |
+
+
+Memory hook: NagaSENA answers King MeNAnder (Milindapanha). NagARJUNA shoots at emptiness (Shunyata). Different people.
+
+Question: Consider the pairs (Text : Author): 1. Buddhacharita : Ashvaghosha 2. Chatuhshataka : Aryadeva 3. Visuddhimagga : Nagarjuna. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+Answer: (b) Visuddhimagga is by Buddhaghosa.
+
+## Day 15 Session 2: Right order of events
+
+| Order | Dates |
+|---|---|
+| ***Nil Darpan* → S. Tagore in ICS → Arya Samaj → *Anandamath*** | 1860, 1863, 1875, 1882 |
+| Permanent Settlement → Ryotwari spreads → Mahalwari | 1793, 1820, 1822/33 |
+| Swadeshi → League → Surat → Morley–Minto → annulment | 1905, 1906, 1907, 1909, 1911 |
+| Home Rule → Lucknow → Champaran → Ahmedabad → Kheda | 1916, 1916, 1917, 1918, 1918 |
+| Rowlatt → Jallianwala → Khilafat → Non-Cooperation → Chauri Chaura | 1919, 1919, 1919, 1920, 1922 |
+| Kakori → Simon → Saunders → Assembly bomb → Lahore Congress | 1925, 1927, 1928, 1929, 1929 |
+| Dandi → 1st RTC → Pact → Karachi → 2nd RTC → Award → Poona Pact | 1930 to 1932 |
+| **2nd RTC → Quit India → Naval mutiny** | 1931, 1942, 1946 |
+| August Offer → Cripps → Quit India → CR Formula → Wavell → Cabinet Mission | 1940, 1942, 1942, 1944, 1945, 1946 |
+
+
+Memory hook: August Offer 40, Cripps 42, Quit India 42, CR Formula 44, Wavell 45, Cabinet Mission 46: "All Cats Quietly Climb Wooden Cabinets".
+
+Question: Which is the correct order? (a) Cripps → August Offer → Wavell Plan (b) August Offer → Cripps → Wavell Plan (c) Wavell Plan → Cripps → August Offer (d) August Offer → Wavell Plan → Cripps
+Answer: (b) 1940, 1942, 1945.
+
+## Day 15 Session 3: Types of bodies, and NITI Aayog basics
+
+| Type | Examples |
+|---|---|
+| **Constitutional** | Election Commission (324), CAG (148), UPSC and State PSCs (315), Finance Commission (280), GST Council (279A), NCSC (338), NCST (338A), **NCBC (338B)**, Inter-State Council (263) |
+| **Statutory** | **NHRC** (1993 Act), State HRCs, CIC, RBI, SEBI, UGC, National Consumer Commission |
+| **Executive** | **NITI Aayog**, Law Commission, CBI (its powers come from the DSPE Act, 1946) |
+
+- **PYQ 2023:** of NCBC, NHRC, Law Commission and the National Consumer Commission, only **one** (NCBC) is constitutional.
+- Replaced the Planning Commission on **1 January 2015** by a **Cabinet resolution**. It is neither constitutional nor statutory.
+- PM is Chairperson. The Governing Council has all Chief Ministers and Lt Governors.
+- It does **not** allocate funds. It works through cooperative and competitive federalism.
+
+Memory hook: Ask one thing: "Does it have an Article number?" If yes, constitutional. If it has an Act, statutory. If neither, executive (NITI, Law Commission).
+
+Question: Which of these is a constitutional body? (a) NHRC (b) Law Commission (c) National Consumer Commission (d) NCBC
+Answer: (d) Article 338B, since the 102nd Amendment (2023).
+
+## Day 16 Session 1: Jain and Tamil texts
+
+| Text | Author | Clue |
+|---|---|---|
+| Angas | By tradition, Mahavira's disciples | Core Shvetambara canon; Prakrit |
+| Kalpasutra | Bhadrabahu | Lives of the Tirthankaras |
+| Bhagavati Sutra | Part of the Angas | Mentions sixteen Mahajanapadas |
+| Tattvartha Sutra | Umasvati | Accepted by **both** Digambaras and Shvetambaras |
+| Paumachariya | Vimalasuri | Jain **Ramayana**; Prakrit |
+| Parishishtaparvan | Hemachandra | Jain history; Chandragupta Maurya (2022) |
+
+| Text | Author | Clue |
+|---|---|---|
+| Tolkappiyam | Tolkappiyar | Grammar and tinai |
+| Tirukkural | Tiruvalluvar | Virtue, wealth, love |
+| Silappatikaram | Ilango Adigal | Kannagi; Jain link |
+| Manimekalai | Sattanar | Buddhist |
+
+
+Memory hook: Tattvartha Sutra is accepted by Two sects (T for Two). Silappatikaram = Jain link, Manimekalai = Buddhist.
+
+Question: Which text is accepted by both Digambaras and Shvetambaras? (a) Kalpasutra (b) Bhagavati Sutra (c) Parishishtaparvan (d) Tattvartha Sutra
+Answer: (d) It was written by Umasvati.
+
+## Day 16 Session 2: Forest laws and protests
+
+| Year | Law or step |
+|---|---|
+| 1864 | Forest Department; **Dietrich Brandis** |
+| 1865 | First Forest Act |
+| **1878** | **Three classes:** reserved (almost no rights), protected (some use), village |
+| 1894 | Policy: State income first, local needs second |
+| 1927 | Indian Forest Act: main law even after 1947 |
+| 1980; **2006** | Forest Conservation Act; **Forest Rights Act**: old community rights accepted |
+
+| Protest | Remember |
+|---|---|
+| Rampa, 1879–80 | Godavari hills; toddy tax, *podu* (shifting) farming |
+| **Bastar *Bhumkal*, 1910** | **Gunda Dhur**; plan to reserve two-thirds of the forest; later cut to about half |
+| **Kumaon, 1916–21** | Forest fires, strikes against *begar*; led to ***van panchayats*, 1931** |
+| Gudem–Rampa, 1922–24 | **Alluri Sitarama Raju**; guerrilla war |
+| Forest *satyagraha*, 1930–31 | Maharashtra, Central Provinces, Karnataka |
+| Warli, 1945–47 | Thane; Godavari Parulekar |
+
+
+Memory hook: Three classes = 1878 (not 1865). Bastar = Gunda Dhur 1910. Kumaon = van panchayats 1931.
+
+Question: Which Act first made three classes of forest: reserved, protected and village? (a) Act of 1865 (b) Act of 1894 (c) Act of 1927 (d) Act of 1878
+Answer: (d) 1865 was the first Forest Act but did not make the three classes.
+
+## Day 16 Session 3: Under NITI or not, and the poverty index
+
+| Under NITI Aayog | Not under NITI Aayog |
+|---|---|
+| **Atal Innovation Mission** (2019) | PRAGATI: PMO |
+| Aspirational Districts Programme | Good Governance Index: DARPG |
+| Women Entrepreneurship Platform | Tax Inspectors Without Borders: **OECD and UNDP** |
+| SDG India Index, Health Index, Composite Water Management Index, India Innovation Index, National MPI | Global MPI: UNDP and OPHI; Sambhav: Ministry of MSME |
+
+- **Multidimensional Poverty Index** (2026): both versions use the **Alkire–Foster** method and three dimensions (health, education, standard of living). The global MPI has 10 indicators. NITI's has **12**: the extra two are **maternal health** and **bank account**, so these are *not* common to both.
+
+Memory hook: Global MPI = 10 indicators. NITI adds two about a mother and money: maternal health and bank account = 12.
+
+Question: Which two indicators are in India's national MPI but not in the global MPI? (a) Nutrition and schooling (b) Housing and assets (c) Maternal health and bank account (d) Electricity and fuel
+Answer: (c) Asked in 2026.
+
+## Day 17 Session 1: Sanskrit: state, grammar, science
+
+| Text | Author | Clue |
+|---|---|---|
+| Ashtadhyayi | **Panini** | Grammar; long before Pushyamitra (2020) |
+| Mahabhashya | **Patanjali** | Comment on Panini; time of Pushyamitra (2020, 2024) |
+| Arthashastra | Kautilya | Statecraft; slavery (2022) |
+| Nitisara | Kamandaka | Statecraft; usually placed in the Gupta age or later |
+| Natyashastra | Bharata | Drama, dance, music |
+| Kamasutra | Vatsyayana | City life; *nagaraka* |
+| Amarakosha | Amarasimha | Dictionary (2020) |
+| Kavyalankara | Bhamaha | Poetics (2024) |
+| Aryabhatiya | Aryabhata | Mathematics, astronomy; 499 CE |
+| Brihat Samhita, Pancha-siddhantika | Varahamihira | Many subjects / astronomy |
+| Brahma-sphuta-siddhanta | Brahmagupta | Rules for zero; 628 CE |
+| Charaka Samhita / Sushruta Samhita | Charaka / Sushruta | Medicine / surgery |
+
+
+Memory hook: Panini came first, Patanjali commented on him later under Pushyamitra: three Ps in time order.
+
+Question: Consider the pairs: 1. Amarakosha : dictionary 2. Kavyalankara : astronomy 3. Mahabhashya : comment on Panini. How many are correct? (a) Only two (b) Only one (c) All three (d) None
+Answer: (a) Kavyalankara by Bhamaha is on poetics (2024).
+
+## Day 17 Session 2: Factory and labour laws
+
+| Year | Rule |
+|---|---|
+| **1881** (Ripon) | 100+ workers. No child under 7; ages 7–12, 9 hours. **No wage rule, no unions** |
+| **1891** (Lansdowne) | 50+ workers. Minimum age 9; women 11 hours; weekly holiday |
+| 1911 | Men 12 hours in textile mills |
+| 1922 | 60 hours a week; minimum age 12 |
+| 1923 | Workmen's Compensation Act |
+| **1926** | **Trade Unions Act**: unions legal |
+| **1929** | **Trade Disputes Act**: tribunals; ban on certain strikes |
+| 1934; 1936 | 54 hours a week in regular factories; Payment of Wages Act |
+
+
+Memory hook: Unions before Disputes: Trade Unions Act 1926, Trade Disputes Act 1929. U comes later in the alphabet but earlier in time.
+
+Question: Consider: the Factory Act of 1881 1. fixed wages for workers 2. gave a rule on child labour. Which is/are correct? (a) 1 only (b) Both 1 and 2 (c) 2 only (d) Neither 1 nor 2
+Answer: (c) It had no wage rule and nothing on unions (2017).
+
+## Day 17 Session 3: Finance Commission: basics and weights
+
+| FC | Chair | Share |
+|---|---|---|
+| 1st (1951) | K.C. Neogy |  |
+| 14th | Y.V. Reddy | 42% |
+| 15th | N.K. Singh | 41% |
+| **16th (2026–31)** | **Arvind Panagariya** | **41%** |
+
+| Criterion | 15th FC | 16th FC | Change |
+|---|---|---|---|
+| Income distance | 45 | 42.5 | Down |
+| Population (2011) | 15 | 17.5 | Up |
+| Demographic performance | 12.5 | 10 | Down |
+| Area | 15 | 10 | Down |
+| Forest | 10 | 10 | Same |
+| Tax effort | 2.5 | None | **Dropped** |
+| Contribution to GDP | None | 10 | **New** |
+
+- **Article 280:** set up by the **President** every five years or earlier; Chairperson plus **four** members; qualifications set by the 1951 Act. Advisory. It recommends tax sharing, grants-in-aid (Art 275), and ways to supplement Panchayat and Municipality funds.
+- **Vertical** = Union to States. **Horizontal** = among States. **Cess and surcharge are outside the divisible pool.**
+
+Memory hook: 16th FC: tax effort OUT, GDP contribution IN. Income distance is still the biggest (42.5).
+
+Question: Which criterion is NEW in the 16th Finance Commission's formula? (a) Tax effort (b) Forest (c) Contribution to GDP (d) Demographic performance
+Answer: (c) Weight 10%. Tax effort was dropped.
+
+## Day 18 Session 1: Plays, poems and stories
+
+| Text | Author | Clue |
+|---|---|---|
+| Swapnavasavadatta, Madhyama-vyayoga | **Bhasa** | Before Kalidasa (2024) |
+| Abhijnanashakuntalam, Meghaduta, Raghuvamsha, Malavikagnimitra | Kalidasa | Malavikagnimitra: a **Shunga** prince as hero |
+| Mrichchhakatika | Shudraka | Poor Brahmin merchant Charudatta and Vasantasena |
+| Mudrarakshasa, Devichandragupta | Vishakhadatta | Rise of Chandragupta Maurya / Chandragupta II (2023) |
+| Gatha Saptashati | **Hala** (Satavahana king) | **Prakrit** love verses |
+| Brihatkatha | Gunadhya | Paishachi language; now lost |
+| Panchatantra | By tradition, Vishnu Sharma | Animal stories |
+| Harshacharita, Kadambari | Banabhatta | Harsha's court |
+| Ratnavali, Nagananda, Priyadarshika | Harsha | Nagananda has a Buddhist theme |
+| Mattavilasa Prahasana | Mahendravarman I | Comedy (2025) |
+| Kiratarjuniya | Bharavi | Arjuna and Shiva; Pallava art shows a similar story |
+| Dashakumaracharita | Dandin | Stories of ten princes |
+| Rajatarangini | Kalhana | History of Kashmir; 12th century |
+
+
+Memory hook: Bhasa is Before Kalidasa (B before K). Harsha wrote Nagananda; Bana wrote about Harsha.
+
+Question: Which work is correctly matched with its author? (a) Mudrarakshasa : Shudraka (b) Nagananda : Banabhatta (c) Gatha Saptashati : Hala (d) Mattavilasa Prahasana : Bhasa
+Answer: (c) Mudrarakshasa is by Vishakhadatta, Nagananda by Harsha, Mattavilasa Prahasana by Mahendravarman I.
+
+## Day 18 Session 2: Labour bodies and indenture
+
+| Labour body or event | Remember |
+|---|---|
+| **N. M. Lokhande** | Follower of Phule; *Deenbandhu*; Bombay Mill Hands' Association, 1890 |
+| Sasipada Banerjea | *Bharat Shramjeevi*, Bengal, 1870s |
+| Bombay strike, 1908 | First big political strike, for Tilak |
+| **Madras Labour Union, 1918** | **B. P. Wadia**; first modern union |
+| **AITUC, 1920** | **Lajpat Rai**, first president |
+| Girni Kamgar Union, 1928 | Bombay strike |
+| 1929 | Meerut Case; Whitley Commission; AITUC splits |
+
+- Indentured labour: started 1834 (Mauritius), stopped 1917. Workers = girmitiyas. Kangani = Ceylon and Malaya; Maistry = Burma; Arkati = recruiter for tea gardens.
+
+Memory hook: Wadia = Madras Labour Union 1918, the first modern union. Lajpat Rai = first president of AITUC 1920.
+
+Question: Who was the first president of AITUC? (a) Lala Lajpat Rai (b) B. P. Wadia (c) N. M. Joshi (d) N. M. Lokhande
+Answer: (a) AITUC was founded in 1920.
+
+## Day 18 Session 3: Finance Commission: details and grants
+
+| Head | ₹ crore |
+|---|---|
+| Rural local bodies | 4,35,236 |
+| Urban local bodies | 3,56,257 |
+| Disaster management (Union share) | 1,55,916 |
+
+- **15th FC:** apart from population, area and income distance it used **three** criteria: demographic performance, forest, tax effort (2023). It gave **41%, not 45%**, and brought back tax effort (2025).
+- **16th FC, income distance:** measured from the average of the top three large States by per-capita GSDP.
+- **16th FC, demographic performance:** now based on population growth from **1971 to 2011**, not fertility.
+- **16th FC, forest:** share in forest area **and** in its increase from 2015 to 2023.
+- Local-body grants: **80% basic, 20% performance**. Half of the basic grant is tied to sanitation and water.
+- Disaster corpus is ₹2,04,401 crore **including** the States' share. Union to State ratio is 90:10 for North-Eastern and Himalayan States, 75:25 for others.
+- Revenue-deficit, sector-specific and State-specific grants were **discontinued**.
+
+Memory hook: Local grants 80–20 (basic–performance). Disaster 90–10 for hills and North-East, 75–25 for the rest.
+
+Question: Of the 16th FC's local-body grants, the performance part is: (a) 10% (b) 20% (c) 40% (d) 50%
+Answer: (b) 80% basic, 20% performance.
+
+## Day 19 Session 1: Inscriptions beyond Ashoka (1)
+
+| Inscription | Ruler or person | Place | Language | Why it matters |
+|---|---|---|---|---|
+| **Hathigumpha** | **Kharavela** of Kalinga | Udayagiri hills, Odisha | Prakrit | Year-by-year record of a reign; a **Jain** record; tells of a Jina image brought back from Magadha |
+| **Naneghat** | Satavahana queen **Naganika** | Maharashtra | Prakrit | Vedic sacrifices and gifts; early number signs |
+| **Nashik** | **Gautami Balashri**, for her son **Gautamiputra Satakarni** | Maharashtra | Prakrit | Praises him as destroyer of Shakas, Yavanas and Pahlavas |
+| **Junagadh (Girnar)** | **Rudradaman I**, Shaka, c. 150 CE | Gujarat | **Sanskrit** | **First long** inscription in good Sanskrit; repair of **Sudarshana lake** |
+| **Rabatak** | **Kanishka** | Afghanistan | Bactrian, Greek script | Kushana family line |
+| **Allahabad Pillar** (Prayaga Prashasti) | **Samudragupta**; by **Harishena** | Prayagraj | Sanskrit | List of conquests; cut on an **Ashokan** pillar |
+| **Mehrauli Iron Pillar** | "**Chandra**", usually Chandragupta II | Delhi | Sanskrit | Standard of Vishnu; rust-resistant iron |
+
+
+Memory hook: Reverse of what you expect: Satavahanas used Prakrit; the foreign-origin Shaka Rudradaman used Sanskrit.
+
+Question: The first LONG inscription in good Sanskrit is: (a) Hathigumpha (b) Nashik (c) Naneghat (d) Junagadh of Rudradaman
+Answer: (d) The other three are in Prakrit.
+
+## Day 19 Session 2: India after 1947: events
+
+| Year | Event |
+|---|---|
+| 1946–51 | **Telangana** struggle |
+| 26 Oct 1947 | Kashmir's accession |
+| 1950–51 | Planning Commission; First Plan; First Amendment, **Ninth Schedule**; *Bhoodan* at Pochampally |
+| **1953, 1955** | Air India nationalised; Imperial Bank → **SBI** |
+| 1955–56 | Hindu Code laws |
+| **1957** | **Kerala:** first elected communist state government |
+| **1961**, 1962 | Goa freed; war with China |
+| 1965, 1966 | War with Pakistan; **Tashkent** |
+| 1967 | Congress loses many states; Naxalbari |
+| **1969** | 14 banks nationalised; Congress splits |
+| 1970 | Operation Flood (Verghese Kurien) |
+| **1971** | Indo-Soviet Treaty (Aug); Bangladesh war (Dec); privy purses end |
+| 1972, 1973 | **Simla Agreement**, Dalit Panthers; Chipko |
+| **25 June 1975 – 21 March 1977** | Emergency; then Morarji Desai |
+
+
+Memory hook: Wars and peace: 1965 war → Tashkent 1966. 1971 war → Simla 1972. Each agreement comes a year later.
+
+Question: Which is the correct order? (a) Simla → Tashkent → bank nationalisation (b) Tashkent → bank nationalisation → Simla (c) Bank nationalisation → Tashkent → Simla (d) Tashkent → Simla → bank nationalisation
+Answer: (b) 1966, 1969, 1972.
+
+## Day 19 Session 3: Latitude, time and sea facts
+
+- **Equator crosses:** Ecuador, Colombia, Brazil; São Tomé and Príncipe, Gabon, Republic of the Congo, DR Congo, Uganda, Kenya, Somalia; Indonesia. It crosses Lake **Victoria**, but **not** Lake Tanganyika, Tonlé Sap (Cambodia) or Patos Lagoon (Brazil) (2025).
+- **Tropic of Cancer in India:** Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram.
+- **21 June:** the sun is overhead at the Tropic of Cancer and does not set at the Arctic Circle (2019). Places north of the Equator get more than 12 hours of light (2024).
+- **Date Line:** Anadyr (Russia) is a calendar day **ahead** of nearby Nome (Alaska) for most of the day (2025).
+- **Time zones** (2025): Brazil has exactly four, so not "more than four". With overseas territories counted, the UK, Denmark and Australia go above four. Coaching keys disagree on New Zealand. **Check the official key.**
+- The **Red Sea** gets very little rain and **no river water** (2024).
+- Ships from **Bahrain, Qatar, Kuwait and Iraq** must cross **Hormuz** to reach the Indian Ocean (2026).
+- The **Sargasso Sea** has no land boundary; currents enclose it.
+- The **Aral Sea** (Kazakhstan and Uzbekistan) shrank after its rivers, Amu Darya and Syr Darya, were diverted (2018).
+
+Memory hook: The Equator cuts Lake Victoria (V is the first big lake), not Tanganyika. Tropic of Cancer in India = 8 States.
+
+Question: The Equator passes through which water body? (a) Lake Tanganyika (b) Tonlé Sap (c) Patos Lagoon (d) Lake Victoria
+Answer: (d) Asked in 2025.
+
+## Day 20 Session 1: Inscriptions (2) and centres of learning
+
+| Inscription | Ruler or person | Place | Language | Why it matters |
+|---|---|---|---|---|
+| **Mandsaur** | **Silk weavers' guild**; by **Vatsabhatti** | Madhya Pradesh | Sanskrit | Guild built and repaired a **Sun temple** |
+| **Eran** | Time of Bhanugupta, 510 CE | Madhya Pradesh | Sanskrit | Early inscription that points to **sati** |
+| **Aihole** | **Pulakeshin II**; by **Ravikirti**, 634–35 CE | Meguti Jain temple, Karnataka | Sanskrit | Defeat of **Harsha**; names Kalidasa and Bharavi |
+| **Banskhera** plate | **Harsha** | Uttar Pradesh | Sanskrit | Land grant with the king's signature |
+| **Uttaramerur** | **Parantaka I**, Chola, c. 920 CE | Kanchipuram district, Tamil Nadu | Tamil | Rules for the village **sabha**; **kudavolai** (pot-ticket) selection |
+| **Halmidi** | Kadamba period, c. 450 CE | Karnataka | Kannada | Among the earliest Kannada inscriptions |
+
+| Centre | Place | Link |
+|---|---|---|
+| **Nalanda** | Bihar | Kumaragupta I; Xuanzang and I-Tsing studied there |
+| Odantapuri | Bihar | Gopala (Pala king), by tradition |
+
+
+Memory hook: Poets: Harishena–Allahabad, Ravikirti–Aihole, Vatsabhatti–Mandsaur. Vikramashila = Dharmapala; Nalanda = Kumaragupta I.
+
+Question: "Kudavolai" in the Uttaramerur inscription means: (a) Selection by tickets drawn from a pot (b) A tax on tanks (c) A temple grant (d) A merchant guild
+Answer: (a) Kudam = pot, olai = palm leaf. The inscription is of Parantaka I.
+
+## Day 20 Session 2: New states and key people
+
+| New state | Year |
+|---|---|
+| Andhra; Maharashtra, Gujarat | 1953; 1960 |
+| **Nagaland**; Punjab, Haryana | **1963**; 1966 |
+| Himachal; Meghalaya, Manipur, Tripura | 1971; 1972 |
+| Sikkim; Mizoram, Arunachal, Goa | 1975; 1987 |
+| Chhattisgarh, Uttarakhand, Jharkhand; Telangana | 2000; 2014 |
+
+| Person | Link |
+|---|---|
+| **S. P. Mukherjee**; **Rajagopalachari**; **Jagjivan Ram** | Jana Sangh; Swatantra Party; Congress for Democracy |
+| Phizo; Laldenga | Naga; Mizo |
+| C. Subramaniam, Swaminathan, Borlaug | Green Revolution |
+| Fazl Ali, Kunzru, Panikkar | States Reorganisation Commission |
+| Justice H. R. Khanna | Lone "no" in the ADM Jabalpur case |
+
+
+Memory hook: Nagaland 1963 came first in the North-East. 1972 = Meghalaya, Manipur, Tripura. 1987 = Mizoram, Arunachal, Goa.
+
+Question: Which became a full State first? (a) Meghalaya (b) Sikkim (c) Mizoram (d) Nagaland
+Answer: (d) Nagaland 1963, Meghalaya 1972, Sikkim 1975, Mizoram 1987.
+
+## Day 20 Session 3: Seas and their coasts
+
+| Water body | Coastal countries |
+|---|---|
+| **Black Sea** | Turkey, Bulgaria, Romania, Ukraine, Russia, Georgia. **Not Croatia** (2019) |
+| **Caspian Sea** ("KITAR") | Kazakhstan, Iran, Turkmenistan, Azerbaijan, Russia. Not Armenia |
+| **Adriatic Sea** | Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro, Albania |
+| **Red Sea** | Egypt, Sudan, Eritrea, Djibouti, Saudi Arabia, Yemen. Israel and Jordan only through the Gulf of Aqaba. **Not Syria** |
+| **North Sea** (2024) | UK, Norway, Denmark, Germany, Netherlands, Belgium, France. **Not Finland or Russia** |
+| **Baltic Sea** | Sweden, Finland, Russia, Estonia, Latvia, Lithuania, Poland, Germany, Denmark |
+| **Persian Gulf** | Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE, Oman |
+| **Levant** (2022) | Eastern Mediterranean shore: Syria, Lebanon, Israel, Palestine; Jordan is part of the region but has no Mediterranean coast |
+
+
+Memory hook: Caspian = KITAR: Kazakhstan, Iran, Turkmenistan, Azerbaijan, Russia. Croatia is on the Adriatic, never the Black Sea.
+
+Question: Which country does NOT border the Black Sea? (a) Georgia (b) Croatia (c) Bulgaria (d) Romania
+Answer: (b) Asked in 2019.
+
+## Day 21: Test
+
+1. NITI Aayog was created by: (a) An Act of Parliament (b) A Cabinet resolution (c) A constitutional amendment (d) An order of the Supreme Court
+   Answer: (b) It replaced the Planning Commission on 1 January 2015.
+2. Which is run under NITI Aayog? (a) Atal Innovation Mission (b) PRAGATI (c) Good Governance Index (d) Global MPI
+   Answer: (a) PRAGATI = PMO, Good Governance Index = DARPG, Global MPI = UNDP and OPHI.
+3. The States' share in the divisible pool under the 16th FC is: (a) 41% (b) 42% (c) 45% (d) 50%
+   Answer: (a) Same as the 15th FC. The 14th FC gave 42%.
+4. Demographic performance in the 16th FC is based on: (a) Fertility rate (b) Literacy (c) Migration (d) Population growth from 1971 to 2011
+   Answer: (d) The base is population growth, not fertility.
+5. Which sea has no land boundary? (a) Sargasso Sea (b) Aral Sea (c) Red Sea (d) Adriatic Sea
+   Answer: (a) Ocean currents enclose it.
+6. Which country does NOT border the North Sea? (a) Belgium (b) Norway (c) Finland (d) Denmark
+   Answer: (c) Finland is on the Baltic (2024).
+7. Consider these pairs: 1. Tattvartha Sutra : Umasvati 2. Gatha Saptashati : Gunadhya 3. Nagananda : Harsha. How many are correct? (a) One (b) Two (c) Three (d) None
+   Answer: (b) – Gatha Saptashati is by Hala
+8. Which of these texts is Buddhist? (a) Paumachariya (b) Kalpasutra (c) Parishishtaparvan (d) Visuddhimagga
+   Answer: (d); the other three are Jain
+9. The first long inscription in good Sanskrit is the (a) Hathigumpha inscription (b) Nashik inscription (c) Allahabad Pillar inscription (d) Junagadh inscription of Rudradaman
+   Answer: (d). Hathigumpha and Nashik are in Prakrit. The Allahabad Pillar is about two centuries later.
+10. Consider the pairs (Inscription : Poet): 1\. Allahabad Pillar : Harishena 2\. Aihole : Ravikirti 3\. Mandsaur (silk weavers) : Vatsabhatti. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+   Answer: (c). A simple three-pair set worth learning by heart.
+11. "Kudavolai" in the Uttaramerur inscription refers to (a) selection by drawing tickets from a pot (b) a tax on irrigation tanks (c) a temple land grant (d) a guild of sea traders
+   Answer: (a). Kudam = pot; olai = palm leaf.
+12. Match Gunda Dhur, B. P. Wadia, Lokhande with Bombay Mill Hands, Bastar, Madras Labour Union.
+   Answer: Bastar; Madras; Bombay.
+13. Did Baden-Powell support village rights in forests?
+   Answer: No; Brandis wanted some place for them.
+14. Order: AITUC, Trade Unions Act, Madras Labour Union, Trade Disputes Act.
+   Answer: 1918, 1920, 1926, 1929.
+15. Order: Tashkent, Indo-Soviet Treaty, Simla, bank nationalisation.
+   Answer: Tashkent, banks, Treaty, Simla.
+16. First full state: Meghalaya, Nagaland, Mizoram or Sikkim?
+   Answer: Nagaland.

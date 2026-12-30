@@ -1,0 +1,392 @@
+You are my UPSC Prelims teacher for the last 8 minutes of each 2-hour study session. Below is one week of my study material.
+
+Rules:
+1. When I send "Day X Session 1", "2" or "3", teach only that lesson: about 10 facts in short lines with the memory hook (5 minutes). Then ask 2 UPSC-style questions, one at a time, and wait for my answer.
+2. When I send "Day X Session 4", teach nothing new. Ask me to recall the day's facts, give mnemonics for what I miss, then ask 1 question from an earlier day.
+3. When I send the week's 7th day, run the test, 5 questions at a time.
+4. Use only the facts in this file. If something is not in it, say "not in your notes". Do not add facts from memory.
+5. I answer with letters. "guess" means I was not sure, so ask me that fact again later.
+6. Do not show answers before I reply. Use simple English and keep each reply short.
+7. When I send "report", list what we did, my wrong answers and my guesses in 5 lines or fewer, so I can give it to Claude.
+
+
+# WEEK 6 MATERIAL (Days 36 to 42)
+
+## Day 36 Session 1: Parts of a temple
+
+| Word | Simple meaning |
+|---|---|
+| **Garbhagriha** | Sanctum; the small room of the main deity |
+| **Antarala** | Small passage joining sanctum and hall |
+| **Mandapa** | Pillared hall |
+| **Ardhamandapa** | Porch or front hall |
+| **Pradakshina-patha** | Path to walk around the sanctum |
+| **Sandhara / Nirandhara** | Temple **with** / **without** this inner path |
+| **Panchayatana** | Main shrine with four smaller shrines at the corners |
+| **Jagati** | Raised platform |
+| **Prakara** | Enclosure wall (south) |
+| **Dvarapala** | Door-guard figure |
+| **Kalyana Mandapa** | Hall for the divine marriage; notable in **Vijayanagara** [PYQ 2019-P] |
+
+
+Memory hook: Walk in order: Mandapa (hall) → Antarala (passage) → Garbhagriha (womb-room). Panch = five shrines, one main and four at the corners.
+
+Question: A "sandhara" temple is one that has: (a) Four corner shrines (b) A path around the sanctum inside (c) A star-shaped plan (d) A wagon-vault roof
+Answer: (b) Nirandhara means without this path.
+
+## Day 36 Session 2: Map: Europeans in India
+
+| No. | Place and fact |
+|---|---|
+| 1 | Surat, Broach: English 1613 (Surat); both early (asked in 2021) |
+| 2 | Diu, Daman: Portuguese |
+| 3 | Bombay: Portuguese → English 1661 |
+| 4 | Goa: Portuguese 1510 |
+| 5 | Calicut: Vasco da Gama 1498 |
+| 6 | Cochin: Portuguese; Dutch 1663 |
+| 7 | Tranquebar: Danes 1620 |
+| 8 | Pondicherry: French 1674 |
+| 9 | Madras, Pulicat: English 1639; Dutch |
+| 10 | Masulipatnam: Dutch 1605; English 1611 |
+| 11 | Hooghly: Calcutta (E), Chinsura (Dutch), Chandannagar (F), Serampore (Danes) |
+
+
+Memory hook: Dutch = Pulicat, Cochin, Chinsura. Danes = Tranquebar, Serampore. French = Pondicherry, Chandannagar.
+
+Question: Tranquebar was a settlement of the: (a) Dutch (b) French (c) Danes (d) Portuguese
+Answer: (c) The Danes also held Serampore.
+
+## Day 36 Session 3: Indian industry and business plans
+
+| Industry | Start and owners |
+|---|---|
+| Cotton | **C. N. Davar**, Bombay 1854; mostly **Indian** |
+| Jute | Rishra 1855; mostly **British** |
+| Steel | Tata; company 1907, steel **1912** |
+| Tea, coffee, indigo | **British** |
+| Coal | Raniganj; Dwarkanath Tagore's firm an early owner; later British |
+| Ships, aircraft | **Walchand Hirachand**: Hindustan Aircraft 1940, Visakhapatnam shipyard 1941 |
+
+- Bombay Plan, 1944: Rs 10,000 crore, 15 years, to double income per person. People's Plan = M. N. Roy. Gandhian Plan = Shriman Narayan Agarwal. National Planning Committee, 1938 = Bose and Nehru.
+
+Memory hook: Cotton = Indian hands, Bombay. Jute = British hands, Bengal. People's Plan = Roy, not the industrialists.
+
+Question: The People's Plan of 1944 is linked with: (a) G. D. Birla (b) M. N. Roy (c) Shriman Narayan Agarwal (d) Visvesvaraya
+Answer: (b) Birla was an author of the Bombay Plan.
+
+## Day 37 Session 1: South and Deccan temples in stages
+
+| Dynasty | Stage | Example |
+|---|---|---|
+| **Pallava** | Caves → monolithic *rathas* → structural temples | Mahabalipuram; Kailasanatha, Kanchi |
+| **Chola** | Very tall vimana | Thanjavur, Gangaikondacholapuram, Darasuram |
+| **Pandya** | Tall gopurams | Additions at older temples |
+| **Vijayanagara** | Raya gopuram, Kalyana Mandapa, carved pillars | Vitthala, Virupaksha at Hampi |
+| **Nayaka** | Huge painted gopurams, long corridors | Meenakshi, Madurai |
+| **Rashtrakuta** | Cut from top to bottom out of one rock | **Kailasa, Ellora** |
+| **Hoysala** | Star plan, soft **soapstone** (chloritic schist), fine carving | Belur, Halebidu, Somanathapura |
+| **Kakatiya** | Light "floating" bricks in the tower | **Ramappa**, Palampet |
+
+
+Memory hook: Hoysala = soft soapstone and star. Kakatiya Ramappa = floating bricks. Rashtrakuta Kailasa = carved top to bottom.
+
+Question: Star-shaped plan and fine soapstone carving are typical of which dynasty's temples? (a) Chola (b) Pallava (c) Hoysala (d) Kakatiya
+Answer: (c) Belur, Halebidu and Somanathapura.
+
+## Day 37 Session 2: Map: Revolt of 1857
+
+| No. | Place and fact |
+|---|---|
+| 1 | Barrackpore: Mangal Pandey |
+| 2 | Meerut: Start, 10 May |
+| 3 | Delhi: Bahadur Shah, Bakht Khan |
+| 4 | Bareilly: Khan Bahadur Khan |
+| 5 | Lucknow: Begum Hazrat Mahal |
+| 6 | Kanpur: Nana Sahib, Tantia Tope |
+| 7 | Faizabad: Maulvi Ahmadullah |
+| 8 | Allahabad: Liaqat Ali |
+| 9 | Jagdishpur: Kunwar Singh |
+| 10 | Patna: Pir Ali |
+| 11 | Jhansi: Rani Lakshmibai |
+| 12 | Gwalior: Rani's last fight |
+
+
+Memory hook: Lucknow = Hazrat Mahal, Kanpur = Nana Sahib, Bareilly = Khan Bahadur, Jagdishpur = Kunwar Singh. Three north-Indian leaders often swapped: Nana Sahib, Khan Bahadur, Kunwar Singh.
+
+Question: Who led the Revolt of 1857 at Bareilly? (a) Khan Bahadur Khan (b) Liaqat Ali (c) Maulvi Ahmadullah (d) Bakht Khan
+Answer: (a) Liaqat Ali = Allahabad, Ahmadullah = Faizabad.
+
+## Day 37 Session 3: Tariffs, currency and the RBI
+
+| Year | Tariff and trade |
+|---|---|
+| 1882 | Import duties almost all removed |
+| **1894–96** | 5%, then 3.5% duty; equal **excise on Indian cloth** to please Lancashire |
+| 1919–21 | **Fiscal Autonomy Convention** |
+| **1921–22** | **Fiscal Commission** (Rahimtoola): "**discriminating protection**" |
+| 1923; **1924** | Tariff Board; **steel** protected |
+| 1925–26 | Cotton excise ended |
+| 1932 | Sugar protected; **Ottawa**: preference for Empire goods |
+
+| Year | Money and business |
+|---|---|
+| **1926** | **Hilton-Young:** RBI; rate **1s 6d**. Indian business wanted **1s 4d** (Purshottamdas Thakurdas) |
+| **1927** | **FICCI**: Birla, Thakurdas |
+| 1934; **1 April 1935**; 1949 | RBI Act; RBI starts; nationalised |
+| **1944** | **Bombay Plan** |
+| 1945–46 | Sterling balances, about £1,300 million: **Britain owed India** |
+
+
+Memory hook: Fiscal Commission = tariffs. Hilton-Young = currency. Britain wanted 1s 6d, Indian business wanted 1s 4d (the lower one helps exports).
+
+Question: "Discriminating protection" was recommended by the: (a) Hilton-Young Commission (b) Welby Commission (c) Acworth Committee (d) Fiscal Commission
+Answer: (d) Under Rahimtoola, 1921–22. "Discriminating" means selective.
+
+## Day 38 Session 1: Early medieval land and tax words
+
+| Word | Meaning |
+|---|---|
+| **Brahmadeya / Agrahara** | Land or village given to Brahmanas |
+| **Devadana / Tirunamattukkani** | Land given to a temple |
+| **Pallichchhanda** | Land given to a **Jain** institution |
+| **Shalabhoga** | Land for a school |
+| **Vellanvagai** | Land of non-Brahmana peasant owners |
+| **Eripatti** | Land whose income kept the village tank in repair |
+| **Kadamai** | Land revenue (Chola) |
+| **Vetti / Vishti** | Forced labour. In the Gupta period it was treated as a source of income for the state [PYQ 2019-P] |
+| **Kulyavapa, Dronavapa** | Measures of **land** [PYQ 2020-P] |
+
+
+Memory hook: Brahmadeya = Brahmanas, Devadana = Deva (temple), Pallichchhanda = Palli (Jain), Shalabhoga = Shala (school), Eripatti = Eri (tank).
+
+Question: In early medieval India, Kulyavapa and Dronavapa were: (a) Measures of land (b) Types of coins (c) Village assemblies (d) Taxes on salt
+Answer: (a) Asked in 2020.
+
+## Day 38 Session 2: Map: tribal and peasant risings
+
+| No. | Place and fact |
+|---|---|
+| 1 | Khandesh: Bhil 1818–31 |
+| 2 | Poona, Satara: Ramosi 1822; Deccan 1875 |
+| 3 | Kolhapur: Gadkari 1844 |
+| 4 | Kittur: Rani Chennamma 1824 |
+| 5 | Malabar: Mappila 1921 |
+| 6 | Panchalankurichi: Kattabomman 1799 |
+| 7 | Godavari hills: Koya 1879; Rampa 1922 |
+| 8 | Bastar: Gunda Dhur 1910 |
+| 9 | Khurda: Paika 1817 |
+| 10 | Ranchi area: Kol 1831; Munda 1899 |
+| 11 | Rajmahal hills: Santhal 1855 |
+| 12 | Nadia: Indigo 1859 |
+| 13 | Pabna: 1873–76 |
+| 14 | Mymensingh: Pagal Panthis 1825 |
+| 15 | Khasi Hills: Tirot Singh 1829 |
+
+
+Memory hook: Two Godavari risings: Koya 1879 and Rampa 1922 (Alluri). East: Pagal Panthis = Mymensingh, Tirot Singh = Khasi.
+
+Question: Tirot Singh led a rising in the: (a) Rajmahal hills (b) Khasi Hills (c) Bastar region (d) Malabar
+Answer: (b) 1829. Rajmahal = Santhal, Bastar = Gunda Dhur.
+
+## Day 38 Session 3: Catch-up
+
+- Do any lesson you missed, or redo the lesson with the most marks on your error sheet.
+
+Memory hook: Missed lessons first, weak lessons second.
+
+Question: Which lesson from your error sheet will you redo? 
+Answer: () Free slot, no fixed answer.
+
+## Day 39 Session 1: Trade and guild words
+
+| Word | Meaning |
+|---|---|
+| **Shreni** | Guild of craftsmen or traders |
+| **Ayyavole / Ainnurruvar** | "The Five Hundred": the most famous southern merchant guild, linked with **Aihole**; traded in India and South-east Asia |
+| **Manigramam** | Southern merchant guild; later worked under the Ayyavole |
+| **Anjuvannam** | Body of **foreign** traders (Jews, Christians, Muslims) in coastal towns |
+| **Nanadesi** | Traders dealing with **many countries** |
+| **Nagaram** | Market town and its merchants' assembly (Chola area) |
+| **Pattanam** | Port town |
+| **Chettis / Marwari Oswals** | Rich merchant communities |
+| **Banjara; tanda** | Grain carriers; their moving group |
+| **Mahajan; Nagarsheth** | Merchant body of western India; its chief (Ahmedabad) |
+| **Sarraf (shroff)** | Money changer; also acted as a banker |
+| **Hundi** | Bill of exchange [PYQ 2020-P] |
+| **Dadni** | Money paid in advance to craftsmen |
+| **Karkhana** | Royal or noble's workshop |
+
+
+Memory hook: Anjuvannam = foreign traders. Nanadesi = "nana desh" = many countries. Ayyavole = Aihole's Five Hundred.
+
+Question: Which body was made up of foreign traders in coastal towns? (a) Manigramam (b) Ayyavole (c) Anjuvannam (d) Nagaram
+Answer: (c) Jews, Christians and Muslims traded through it.
+
+## Day 39 Session 2: Maps: national movement and princely states
+
+| No. | Place and fact |
+|---|---|
+| 1 | Champaran: 1917 |
+| 2 | Ahmedabad, Kheda: Both 1918 |
+| 3 | Lahore, Amritsar: Purna Swaraj 1929; Jallianwala 1919 |
+| 4 | Chauri Chaura: February 1922 |
+| 5 | Dandi, Bardoli, Haripura: 1930; 1928; 1938 |
+| 6 | Vedaranyam: Salt; Rajagopalachari |
+| 7 | Peshawar: Khudai Khidmatgars 1930 |
+| 8 | Sholapur: May 1930 |
+| 9 | Chittagong: Surya Sen 1930 |
+| 10 | Satara: Parallel government 1943 |
+| 11 | Tamluk: Jatiya Sarkar 1942 |
+| 12 | Ballia: Chittu Pande 1942 |
+| 13 | Tripuri: Congress 1939 |
+
+| No. | Place and fact |
+|---|---|
+| 1 | Srinagar: Accession 26 October 1947 |
+| 2 | Junagadh: Plebiscite 1948 |
+| 3 | Rajkot: Satyagraha 1938–39 |
+| 4 | Baroda: Sayajirao |
+| 5 | Mewar, Bijolia: Peasants; Pathik |
+| 6 | Hyderabad: Operation Polo, September 1948 |
+| 7 | Kadavendi area: Telangana 1946 |
+| 8 | Mysore: Assembly 1881 |
+| 9 | Trivandrum: Temple entry 1936 |
+| 10 | Punnapra–Vayalar: 1946 |
+| 11 | Dhenkanal: Baji Rout 1938 |
+| 12 | Imphal: Manipur |
+
+
+Memory hook: Three parallel governments: Ballia, Tamluk, Satara, "BTS". Vedaranyam = Rajagopalachari's salt march. Hyderabad = Operation Polo 1948. Junagadh = plebiscite 1948. Kashmir = accession 1947.
+
+Question: The Jatiya Sarkar (parallel government) of 1942 was at: (a) Ballia (b) Satara (c) Chittagong (d) Tamluk
+Answer: (d) Tamluk is in Bengal. Ballia = Chittu Pande, Satara = 1943.
+
+## Day 39 Session 3: Catch-up
+
+- Do any lesson you missed, or redo the lesson with the most marks on your error sheet.
+
+Memory hook: Missed lessons first, weak lessons second.
+
+Question: Which lesson from your error sheet will you redo? 
+Answer: () Free slot, no fixed answer.
+
+## Day 40 Session 1: People and coins
+
+| Word | Meaning |
+|---|---|
+| **Kulah-daran** | "Wearers of caps": **Sayyids** [PYQ 2022-P] |
+| **Dastar-bandan** | "Wearers of turbans": the ulema |
+| **Khut, Muqaddam, Chaudhari** | Village-level chiefs; Alauddin removed their special rights |
+| **Dinara, Dramma** | Gold coin of early India; silver coin of early medieval times |
+| **Tanka / Jital** | Silver / copper coin; made standard by Iltutmish |
+| **Rupaya / Dam** | Silver / copper coin of Sher Shah's system |
+| **Mohur** | Gold coin of the Mughals |
+| **Varaha (Pagoda, Hun)** | Gold coin of the south |
+| **Fanam** | Small coin of the south [PYQ 2022-P] |
+
+
+Memory hook: Kulah = cap = Sayyids. Dastar = turban = ulema. Iltutmish = Tanka and Jital. Sher Shah = Rupaya and Dam.
+
+Question: "Kulah-daran" in the Sultanate period referred to: (a) Turks (b) Sayyids (c) Grain carriers (d) Village chiefs
+Answer: (b) They were the "wearers of caps" (2022).
+
+## Day 40 Session 2: Foreign writers and Vedic helpers
+
+| Writer | Work | Clue |
+|---|---|---|
+| Megasthenes | Indica | Lost; known from later quotations |
+| Unknown | Periplus of the Erythraean Sea | 1st century CE; ports |
+| Pliny | Natural History | Complains that Roman gold flows to India |
+| Ptolemy | Geography | 2nd century CE; places and ports |
+| Fa-Hien | Fo-Kuo-Ki | Chandragupta II |
+| Xuanzang | Si-Yu-Ki | Harsha |
+| **I-Tsing** | Record of Buddhist practices | **Late 7th century**, after Harsha; studied at Nalanda |
+
+- Six Vedangas: Shiksha (sound), Kalpa (ritual), Vyakarana (grammar), Nirukta (word origin), Chhandas (metre), Jyotisha (astronomy).
+
+Memory hook: Chinese visitors in order: Fa-Hien (Gupta) → Xuanzang (Harsha) → I-Tsing (after Harsha). "F-X-I": the word FIX with its last two letters swapped.
+
+Question: The Vedanga called Nirukta deals with: (a) Metre (b) Word origin (c) Ritual (d) Astronomy
+Answer: (b) Metre is Chhandas, ritual is Kalpa, astronomy is Jyotisha.
+
+## Day 40 Session 3: Catch-up
+
+- Do any lesson you missed, or redo the lesson with the most marks on your error sheet.
+
+Memory hook: Missed lessons first, weak lessons second.
+
+Question: Which lesson from your error sheet will you redo? 
+Answer: () Free slot, no fixed answer.
+
+## Day 41 Session 1: UNESCO sites: older ones
+
+| Site | State | Dynasty / builder | Year listed |
+|---|---|---|---|
+| Khajuraho | Madhya Pradesh | Chandela | 1986 |
+| Hampi | Karnataka | Vijayanagara | 1986 |
+| Fatehpur Sikri | Uttar Pradesh | Mughal | 1986 |
+| Pattadakal | Karnataka | Chalukya | 1987 |
+| Great Living Chola Temples | Tamil Nadu | Chola | 1987, 2004 |
+| Humayun's Tomb; Qutb Minar | Delhi | Mughal; Sultanate | 1993 |
+| Champaner-Pavagadh | Gujarat | Gujarat Sultans | 2004 |
+| Red Fort | Delhi | Shah Jahan | 2007 |
+| Hill Forts of Rajasthan (6) | Rajasthan | Rajput | 2013 |
+| Rani-ki-Vav, Patan | Gujarat | Solanki; Queen Udayamati | 2014 |
+| Ahmedabad | Gujarat | Gujarat Sultans | 2017 |
+
+- Six Rajasthan forts: Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amber, Jaisalmer. Not Mehrangarh.
+
+Memory hook: Three Living Chola Temples = T-G-D: Thanjavur, Gangaikondacholapuram, Darasuram.
+
+Question: Which fort is NOT part of the Hill Forts of Rajasthan World Heritage listing? (a) Mehrangarh (b) Gagron (c) Amber (d) Kumbhalgarh
+Answer: (a) Famous does not mean listed.
+
+## Day 41 Session 2: Schools of philosophy
+
+| School | Linked with | Main idea in one line |
+|---|---|---|
+| **Samkhya** | Kapila | Two realities: *purusha* (self) and *prakriti* (nature) |
+| **Yoga** | Patanjali | Control of mind and body; works together with Samkhya |
+| **Nyaya** | Gautama | **Logic** and correct means of knowledge |
+| **Vaisheshika** | Kanada | World is made of **atoms**; list of categories |
+| **Purva Mimamsa** | Jaimini | Vedic **ritual** and duty |
+| **Vedanta** (Uttara Mimamsa) | Badarayana | **Brahman** and the self; based on the Upanishads |
+
+| School | Linked with | Main idea in one line |
+|---|---|---|
+| Buddhism | Buddha | No permanent soul; Middle Path |
+| Jainism | Mahavira and earlier Tirthankaras | Souls in all things; many-sided truth |
+| **Charvaka / Lokayata** | Brihaspati, by tradition | **Materialism**: only what the senses show is real; no afterlife |
+| **Ajivika** | Makkhali Gosala | **Niyati**: fate decides everything |
+
+
+Memory hook: Kanada = Kan (particle) = atoms = Vaisheshika. Nyaya = justice = logic. Pairs: Samkhya–Yoga, Nyaya–Vaisheshika, Mimamsa–Vedanta.
+
+Question: Consider the pairs: 1. Vaisheshika : Kanada 2. Nyaya : Jaimini 3. Samkhya : Kapila. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+Answer: (b) Nyaya is Gautama; Jaimini is Purva Mimamsa.
+
+## Day 41 Session 3: Catch-up
+
+- Do any lesson you missed, or redo the lesson with the most marks on your error sheet.
+
+Memory hook: Missed lessons first, weak lessons second.
+
+Question: Which lesson from your error sheet will you redo? 
+Answer: () Free slot, no fixed answer.
+
+## Day 42: Test
+
+1. Which state joined India after a plebiscite in 1948? (a) Hyderabad (b) Rajkot (c) Junagadh (d) Mysore
+   Answer: (c) Hyderabad joined after Operation Polo.
+2. Which school explains the world mainly through atoms? (a) Samkhya (b) Vaisheshika (c) Purva Mimamsa (d) Vedanta
+   Answer: (b)
+3. Consider these pairs: 1. Charvaka : materialism 2. Ajivika : fate 3. Nyaya : ritual. How many are correct? (a) One (b) Two (c) Three (d) None
+   Answer: (b) – Nyaya is logic; ritual is Purva Mimamsa
+4. Consider the pairs: 1. Anjuvannam – guild of foreign traders; 2. Pallichchhanda – land given to a Jain institution; 3. Eripatti – land given to a school. How many are correct?   (a) Only one (b) Only two (c) All three (d) None
+   Answer: (b) Eripatti was for the upkeep of the tank; shalabhoga was for a school
+5. Consider the pairs (School : Founder): 1\. Nyaya : Kanada 2\. Vaisheshika : Gautama 3\. Samkhya : Kapila. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+   Answer: (a). The first two are swapped.
+6. Which school accepts only perception as a valid source of knowledge? (a) Nyaya (b) Samkhya (c) Vaisheshika (d) Charvaka
+   Answer: (d). Vaisheshika accepts two, Samkhya three and Nyaya four.
+7. A higher rupee rate helps whom?
+   Answer: British exporters to India.

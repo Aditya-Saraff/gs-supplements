@@ -1,0 +1,465 @@
+You are my UPSC Prelims teacher for the last 8 minutes of each 2-hour study session. Below is one week of my study material.
+
+Rules:
+1. When I send "Day X Session 1", "2" or "3", teach only that lesson: about 10 facts in short lines with the memory hook (5 minutes). Then ask 2 UPSC-style questions, one at a time, and wait for my answer.
+2. When I send "Day X Session 4", teach nothing new. Ask me to recall the day's facts, give mnemonics for what I miss, then ask 1 question from an earlier day.
+3. When I send the week's 7th day, run the test, 5 questions at a time.
+4. Use only the facts in this file. If something is not in it, say "not in your notes". Do not add facts from memory.
+5. I answer with letters. "guess" means I was not sure, so ask me that fact again later.
+6. Do not show answers before I reply. Use simple English and keep each reply short.
+7. When I send "report", list what we did, my wrong answers and my guesses in 5 lines or fewer, so I can give it to Claude.
+
+
+# WEEK 5 MATERIAL (Days 29 to 35)
+
+## Day 29 Session 1: Medieval ports, sites and rivers
+
+| Coast | Ports |
+|---|---|
+| **Gujarat** | Cambay (Khambhat), Broach (Bharuch), Surat, Diu |
+| **Konkan and Karnataka** | Chaul, Dabhol, Goa, **Bhatkal** (Portuguese fort allowed by Krishnadevaraya [PYQ 2024-P]) |
+| **Kerala** | Calicut (Kozhikode), Cochin, Quilon (Kollam) |
+| **Tamil Nadu** | Nagapattinam, Mamallapuram, Pulicat |
+| **Andhra** | **Motupalli** (Kakatiya [PYQ 2017-P]), Masulipatnam |
+| **Bengal** | Satgaon (Saptagram), Hooghly; Chittagong (now Bangladesh) |
+
+| River | Sites |
+|---|---|
+| **Tungabhadra** | Hampi |
+| **Kaveri** | Srirangam; Thanjavur region |
+| **Godavari** | Paithan, Nashik |
+| **Bhima** | Pandharpur |
+| **Narmada** | Omkareshwar, Maheshwar, Bhedaghat |
+| **Tapi** | Burhanpur, Surat |
+| **Yamuna** | Delhi, Agra |
+
+- Ghantasala, Kadura and Chaul = ports of the Gupta period (2020).
+
+Memory hook: West coast from north to south: Cambay → Chaul → Bhatkal → Calicut → Quilon. Motupalli = Kakatiya, not Machilipatnam. Hampi = Tungabhadra, but Pattadakal and Aihole = Malaprabha. "Hampi hugs Tunga; Pattadakal prefers Mala".
+
+Question: Which was the important seaport of the Kakatiya kingdom? (a) Masulipatnam (b) Pulicat (c) Motupalli (d) Nagapattinam
+Answer: (c) Asked in 2017.
+
+## Day 29 Session 2: Rajasthani, Pahari and Deccani painting
+
+| School | Remember |
+|---|---|
+| **Mewar** | *Ragamala* painted at **Chawand, 1605**, by **Nisardin**; later Sahibdin |
+| **Bundi** | Thick greenery, water, night sky |
+| **Kota** | **Hunting** scenes |
+| **Kishangarh** | **Bani Thani** [PYQ 2018-P]; painter **Nihal Chand**, ruler **Savant Singh**; long faces and eyes |
+| **Bikaner** | Strong Mughal influence |
+| **Marwar (Jodhpur)** | Portraits, folk love stories such as Dhola-Maru |
+
+| School | Remember |
+|---|---|
+| **Basohli** | Bold colours; *Rasamanjari*; Raja **Kirpal Pal** |
+| **Guler** | Softer style; family of Pandit Seu, **Manaku** and **Nainsukh** |
+| **Kangra** | Gentle, lyrical; Raja **Sansar Chand**; *Gita Govinda*, *Bhagavata Purana* |
+| **Ahmadnagar** | *Tarif-i-Husain Shahi* |
+| **Bijapur** | *Nujum-ul-Ulum*; **Ibrahim Adil Shah II**, author of *Kitab-i-Nauras* |
+| **Golconda** | Rich gold and Persian influence |
+
+
+Memory hook: Kota = hunting. Kishangarh = Bani Thani by Nihal Chand. Nathdwara = Pichhwai of Shrinathji. Basohli = Bold. Kangra = Sansar Chand, soft and lyrical. Guler = Nainsukh and Manaku.
+
+Question: The painting "Bani Thani" belongs to which school? (a) Kangra (b) Bundi (c) Kishangarh (d) Mewar
+Answer: (c) Asked in 2018. Kangra is Pahari, not Rajasthani.
+
+## Day 29 Session 3: River mouths (1)
+
+| River | Mouth | River | Mouth |
+|---|---|---|---|
+| **Mekong** | South China Sea, not Andaman | **Volga** | Caspian Sea |
+| **Thames** | North Sea, not Irish | **Zambezi** | Indian Ocean |
+| Rhine | North Sea | Danube | Black Sea |
+| Seine | English Channel | Po | Adriatic Sea |
+| Irrawaddy, Salween | Andaman Sea | Chao Phraya | Gulf of Thailand |
+
+
+Memory hook: Traps first: Mekong = South China Sea, Thames = North Sea, Volga = Caspian, Zambezi = Indian Ocean.
+
+Question: Which pair is correctly matched? (a) Mekong : Andaman Sea (b) Thames : Irish Sea (c) Danube : Adriatic Sea (d) Volga : Caspian Sea
+Answer: (d) Mekong = South China Sea, Thames = North Sea, Danube = Black Sea (2020 pattern).
+
+## Day 30 Session 1: UNESCO sites: new ones first
+
+| Year | Site | State | Point |
+|---|---|---|---|
+| 2021 | **Ramappa temple** | Telangana | Kakatiya; also **Dholavira** (Gujarat) the same year |
+| 2023 | **Hoysala temples** | Karnataka | Belur, Halebidu, Somanathapura [PYQ 2024-P] |
+| 2023 | **Santiniketan** | West Bengal | Tagore [PYQ 2024-P] |
+| 2024 | **Moidams** | Assam | **Burial mounds** of Ahom royals [PYQ 2026-P] |
+| 2025 | **Maratha Military Landscapes** | Maharashtra + Tamil Nadu | 12 forts: 11 in Maharashtra, and **Gingee** in Tamil Nadu |
+
+| Site | State | Dynasty / builder | Year listed |
+|---|---|---|---|
+| Ellora | Maharashtra | Kailasa: Rashtrakuta | 1983 |
+| Agra Fort, Taj Mahal | Uttar Pradesh | Mughal | 1983 |
+| Konark | Odisha | Eastern Ganga | 1984 |
+| Mahabalipuram | Tamil Nadu | Pallava | 1984 |
+
+
+Memory hook: 2021 Ramappa, 2023 Hoysala and Santiniketan, 2024 Moidams, 2025 Maratha forts, 2026 Sarnath. Only one Maratha fort is outside Maharashtra: Gingee.
+
+Question: Moidams, listed by UNESCO in 2024, are: (a) Rock-cut caves (b) Hill forts (c) Stepwells (d) Burial mounds of Ahom royals
+Answer: (d) They are in Assam (2026).
+
+## Day 30 Session 2: Music: books and people
+
+| Book / person | Remember |
+|---|---|
+| ***Brihaddeshi*** | Matanga; early text that discusses **raga** |
+| ***Sangita Ratnakara*** | **Sharngadeva**, 13th century; Yadava court at Devagiri |
+| ***Man Kutuhal*** | Court of **Man Singh Tomar** of Gwalior; linked with **Dhrupad** |
+| ***Kitab-i-Nauras*** | Ibrahim Adil Shah II of Bijapur |
+| ***Chaturdandi Prakashika*** | **Venkatamakhin**, 17th century; base of the **72 melakarta** system |
+| **Amir Khusrau** | Traditionally linked with qawwali and khayal (~) |
+| **Husain Shah Sharqi** (Jaunpur) | Patron of khayal |
+| **Tansen** | Composed Dhrupads. UPSC 2019: the title "Tansen" was **not** given by Akbar [PYQ 2019-P] |
+| **Purandaradasa** | "Father of Carnatic music"; Vijayanagara period |
+| **Annamacharya** | Songs on Venkateshwara; **not** a contemporary of Tyagaraja [PYQ 2018-P] |
+| **Tyagaraja, Dikshitar, Syama Sastri** | Carnatic trinity |
+
+
+Memory hook: Bhatkhande = ten thaats. Paluskar = Lahore 1901. Venkatamakhin = 72 melakarta. Annamacharya was NOT a contemporary of Tyagaraja.
+
+Question: Sangita Ratnakara was written by: (a) Matanga (b) Venkatamakhin (c) Purandaradasa (d) Sharngadeva
+Answer: (d) Written in the 13th century at the Yadava court of Devagiri.
+
+## Day 30 Session 3: River mouths (2) and river cities
+
+| River | Mouth | River | Mouth |
+|---|---|---|---|
+| Yangtze | East China Sea | Yellow River | Bohai Sea |
+| Ob, Yenisei, Lena | Arctic Ocean | Amur | Tatar Strait |
+| Nile | Mediterranean | Niger | Gulf of Guinea |
+| Congo | Atlantic | Amazon, Orinoco | Atlantic |
+
+- **City and river:** Baghdad and Mosul, Tigris; Vienna, Budapest and Belgrade, Danube; Kyiv, Dnieper; Paris, Seine; Rome, Tiber; Khartoum, Blue and White Nile.
+
+Memory hook: Danube = V-B-B: Vienna, Budapest, Belgrade. Baghdad is on the Tigris, not the Euphrates.
+
+Question: Which city stands on the Dnieper? (a) Belgrade (b) Vienna (c) Kyiv (d) Rome
+Answer: (c) Belgrade and Vienna are on the Danube, Rome on the Tiber.
+
+## Day 31 Session 1: Mughal officers (1): the centre
+
+| Level | Officer | Work |
+|---|---|---|
+| **Centre** | **Wakil** | Chief deputy of the emperor; lost power after Bairam Khan |
+| **Centre** | **Diwan / Wazir** | Revenue and finance |
+| **Centre** | **Mir Bakshi** | Military pay, mansab records, intelligence |
+| **Centre** | **Mir Saman (Khan-i-Saman)** | Royal household and karkhanas |
+| **Centre** | **Sadr-us-Sudur** | Charity and religious land grants |
+| **Centre** | **Qazi-ul-Quzat** | Chief judge |
+| **Centre** | **Muhtasib** | Public morals |
+| **Centre** | **Mir Atish** | Artillery |
+| **Centre** | **Mir Bahr** | Boats, river transport |
+| **Suba** (province) | **Subadar** | Governor |
+
+
+Memory hook: Mir Bakshi = pay Boss of the army. Mir Saman = household saman (goods). Mir Atish = atish (fire) = artillery. Mir Bahr = bahr (sea) = boats.
+
+Question: Who looked after the royal household and karkhanas? (a) Mir Bakshi (b) Mir Saman (c) Mir Atish (d) Sadr-us-Sudur
+Answer: (b) Mir Bakshi handled military pay and mansab records.
+
+## Day 31 Session 2: Gharanas and thaats
+
+| Gharana | Singers to remember |
+|---|---|
+| **Gwalior** (oldest khayal gharana) | Haddu Khan, Hassu Khan, V. D. Paluskar |
+| **Agra** | Faiyaz Khan |
+| **Kirana** | Abdul Karim Khan, **Bhimsen Joshi**, Gangubai Hangal |
+| **Jaipur-Atrauli** | Alladiya Khan (founder), **Mallikarjun Mansur** [PYQ 2026-P], Kesarbai Kerkar, Kishori Amonkar |
+| **Patiala** | Bade Ghulam Ali Khan |
+| **Mewati** | Pandit Jasraj |
+
+| Hindustani thaat | Carnatic melakarta |
+|---|---|
+| **Bilawal** | **Dheera Shankarabharanam** [PYQ 2026-P] |
+| **Kalyan** | Mechakalyani |
+| **Bhairav** | Mayamalavagowla |
+| **Bhairavi** | Hanumatodi |
+| **Kafi** | Kharaharapriya |
+| Khamaj | Harikambhoji |
+| Asavari | Natabhairavi |
+| Purvi | Kamavardhini |
+| Marwa | Gamanashrama |
+| Todi | Shubhapantuvarali |
+
+- Learn the first five thaats. Read the other five once.
+
+Memory hook: Do not trust the name: Hindustani Todi is Shubhapantuvarali, and Bhairavi is Hanumatodi. Learn the first five rows only. Three singers from Karnataka, all Hindustani: Bhimsen Joshi and Gangubai Hangal = Kirana; Mallikarjun Mansur = Jaipur-Atrauli.
+
+Question: The Hindustani thaat Bilawal matches which Carnatic scale? (a) Mechakalyani (b) Kharaharapriya (c) Dheera Shankarabharanam (d) Hanumatodi
+Answer: (c) Asked in 2026.
+
+## Day 31 Session 3: Places in news (1)
+
+| Place | Where | Place | Where |
+|---|---|---|---|
+| Kirkuk, Mosul (2018) | Iraq | Aleppo (2018) | Syria |
+| Mazar-i-Sharif (2018) | Afghanistan | Catalonia (2018, 2022) | Spain |
+| Mindanao (2018) | Philippines | Oromia (2018), Amhara (2022), Tigray (2023) | Ethiopia |
+| Anatolia (2022) | Turkey | Cabo Delgado (2022) | Mozambique |
+| Donbas, Kherson (2023) | Ukraine | Kachin (2023) | Myanmar |
+
+
+Memory hook: Ethiopia has three: Oromia, Amhara, Tigray ("OAT"). Mosul and Kirkuk = Iraq, Aleppo = Syria.
+
+Question: Cabo Delgado, in the news for conflict, is in: (a) Mali (b) DR Congo (c) Mozambique (d) Ethiopia
+Answer: (c) Asked in 2022.
+
+## Day 32 Session 1: Mughal officers (2): province to village
+
+| Level | Officer | Work |
+|---|---|---|
+| **Suba** (province) | **Provincial Diwan** | Revenue; answered to the central diwan |
+| **Sarkar** (district) | **Faujdar** | Law and order, troops |
+| **Sarkar** (district) | **Amalguzar** | Revenue collection |
+| **Pargana** | **Shiqdar** | General administration |
+| **Pargana** | **Amil** | Revenue |
+| **Pargana** | **Qanungo** | Land records of the pargana |
+| **Town** | **Kotwal** | Police, markets, weights, watch on strangers |
+| **Village** | **Muqaddam** | Headman |
+| **Village** | **Patwari** | Village accounts |
+| **News** | **Waqia-navis** | Reporter who sent news to the court |
+
+
+Memory hook: Size goes down: Suba → Sarkar → Pargana → Village. Faujdar = district, Kotwal = town. Qanungo = pargana, Patwari = village.
+
+Question: Which pair is NOT correctly matched? (a) Sarkar : Faujdar (b) Town : Kotwal (c) Pargana : Qanungo (d) Village : Amalguzar
+Answer: (d) Amalguzar collected revenue in the sarkar. The village had the Muqaddam and Patwari.
+
+## Day 32 Session 2: Folk painting (1)
+
+| Painting | State | Remember |
+|---|---|---|
+| **Madhubani (Mithila)** | Bihar | Made by women; walls, now paper; no empty space |
+| **Manjusha** | Bihar (Bhagalpur) | Story of **Bihula–Bishahari**; snake motifs |
+| **Pidhiya** | Bihar (Bhojpur) | Women's wall art; GI reported in June 2026 |
+| **Pattachitra** | Odisha; also West Bengal | Odisha: **Raghurajpur**, Jagannath themes. Bengal: Patuas sing with scrolls |
+| **Kalighat** | West Bengal (Kolkata) | 19th century; bold lines; social satire |
+| **Sohrai–Khovar** | Jharkhand (Hazaribagh) | Sohrai = harvest; Khovar = marriage |
+| **Warli** | Maharashtra | White rice paste on mud; circles, triangles; **tarpa** dance |
+| **Phad** | Rajasthan | Long scroll; **Bhopa** priests sing of **Pabuji and Devnarayan** |
+| **Pichhwai** | Rajasthan (**Nathdwara**) | Cloth hung behind **Shrinathji** (Krishna) |
+| **Pithora** | Gujarat; also Madhya Pradesh | **Rathwa** and Bhil; horses; ritual wall art; GI reported in July 2026 |
+
+
+Memory hook: Phad = long scroll of the Bhopa priests, Rajasthan. Sohrai = harvest, Khovar = marriage, Jharkhand. Kalighat laughs at the babu.
+
+Question: Consider the pairs: 1. Manjusha : Bihar 2. Phad : Gujarat 3. Sohrai–Khovar : Jharkhand. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+Answer: (b) Phad is from Rajasthan.
+
+## Day 32 Session 3: Places in news (2)
+
+| Place | Where | Place | Where |
+|---|---|---|---|
+| North Kivu, Ituri (2023) | DR Congo | Nagorno-Karabakh (2023) | Azerbaijan |
+| Senkaku (2022) | East China Sea: Japan and China | Lake Faguibine (2022) | Mali |
+| Mallorca (2025) | Spain | Normandy (2025) | France |
+| Sardinia (2025) | Italy | Tungurahua (2026) | Ecuador |
+| Bidibidi (2022) | Uganda | Dadaab (2022) | Kenya |
+
+
+Memory hook: Refugee pair: Bidibidi = Uganda (b–u), Dadaab = Kenya. Islands: Mallorca = Spain, Sardinia = Italy.
+
+Question: Which pair is correctly matched? (a) Bidibidi : Kenya (b) Kachin : Thailand (c) Lake Faguibine : Chad (d) North Kivu : DR Congo
+Answer: (d) Bidibidi = Uganda, Kachin = Myanmar, Lake Faguibine = Mali.
+
+## Day 33 Session 1: Mughal land and rank words (1)
+
+| Word | Meaning |
+|---|---|
+| **Khalisa** | Land whose income went to the emperor's treasury |
+| **Jagir** | Right to collect revenue instead of cash salary; transferable, not ownership |
+| **Tankha jagir** | Ordinary jagir given for salary |
+| **Watan jagir** | Hereditary home territory of a Rajput or other chief |
+| **Altamgha** | Hereditary grant started by **Jahangir** |
+| **Madad-i-maash / Suyurghal** | Grant to scholars, holy men and the needy; looked after by the **Sadr** |
+| **Milkiyat** | Zamindar's own personal land |
+| **Zabt** | System based on measured land and fixed cash rates |
+
+
+Memory hook: Watan = homeland, so watan jagir stays in the family. Tankha = salary, so tankha jagir moves. Altamgha = Jahangir.
+
+Question: Consider: 1. Tankha jagirs were given for salary and could be transferred. 2. Altamgha grants were started by Akbar. Which is/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2
+Answer: (a) Altamgha was started by Jahangir.
+
+## Day 33 Session 2: Folk painting (2) and GI
+
+| Painting | State | Remember |
+|---|---|---|
+| **Rogan** | Gujarat (Kutch) | Thick **castor-oil** colour on cloth |
+| **Mata ni Pachedi** | Gujarat (Ahmedabad) | Cloth shrine of the Mother Goddess |
+| **Gond** | Madhya Pradesh | Dots and dashes; **Jangarh Singh Shyam** |
+| **Cheriyal** | **Telangana** | Story scrolls of the Nakashi artists; strong red ground |
+| **Kalamkari** | Andhra Pradesh | **Srikalahasti** = pen; **Machilipatnam** = block print |
+| **Thanjavur** | Tamil Nadu | **Gold foil**, raised work, glass or stones |
+| **Mysore** | Karnataka | Finer and flatter gold work than Thanjavur |
+| **Aipan** | Uttarakhand (Kumaon) | White rice paste on red ground |
+| **Thangka** | Ladakh, Sikkim, Arunachal | Buddhist painted scroll |
+
+- GI: goods whose quality comes from a place. Act of 1999, in force 2003, registry at Chennai, valid 10 years and renewable, held by a group, follows TRIPS (WTO). First Indian GI: Darjeeling tea.
+
+Memory hook: Rogan = castor-oil colour, Kutch. Cheriyal = Telangana. Srikalahasti = pen, Machilipatnam = block print.
+
+Question: India passed the GI Act of 1999 to meet its duties under the: (a) ILO (b) WIPO (c) UNCTAD (d) WTO
+Answer: (d) Through the TRIPS agreement (2018).
+
+## Day 33 Session 3: Constitution: dates and numbers
+
+| Number or date | Fact |
+|---|---|
+| **389 → 299** | Planned size (296 British India + 93 states); size after Partition |
+| **208 and 73** | Seats of Congress and League, 1946 |
+| **9 Dec 1946** | First sitting; provisional President **Sachchidananda Sinha** (asked in **2024**) |
+| 11 Dec 1946 | Rajendra Prasad elected President |
+| **13 Dec 1946; 22 Jan 1947** | Objectives Resolution moved by Nehru; passed |
+| **29 Aug 1947** | **Drafting Committee** (asked in **2023**: it was *not* set up on 26 Nov 1949) |
+| Feb 1948; 4 Nov 1948 | Draft published; brought to the Assembly |
+| **26 Nov 1949** | **Adopted** |
+| 24 Jan 1950; **26 Jan 1950** | Signed, anthem accepted; **in force** |
+| 2 years, 11 months, 18 days | Time taken. 395 Articles, 22 Parts, 8 Schedules |
+
+
+Memory hook: The 26th comes twice: 26 Nov 1949 adopted, 26 Jan 1950 in force. Drafting Committee = 29 Aug 1947, two weeks after freedom.
+
+Question: The Drafting Committee was set up on: (a) 9 December 1946 (b) 29 August 1947 (c) 26 November 1949 (d) 22 January 1947
+Answer: (b) UPSC used the wrong date 26 November 1949 as a trap in 2023.
+
+## Day 34 Session 1: Mughal land and rank words (2)
+
+| Word | Meaning |
+|---|---|
+| **Batai (Ghalla-bakhshi)** | Crop sharing |
+| **Kankut** | Estimate of the standing crop |
+| **Jama / Hasil** | Assessed amount / amount really collected |
+| **Khud-kasht / Pahi-kasht** | Peasant of the same village / peasant from another village |
+| **Zat / Sawar** | Personal rank and pay / number of horsemen to keep |
+| **Dagh / Chehra** | Branding of horses / descriptive roll of soldiers |
+| **Du-aspa sih-aspa** | Rule that let a noble keep more horsemen without raising his zat; linked with Jahangir |
+
+- Akbar's four land types: Polaj (every year) → Parauti (short rest) → Chachar (3–4 years) → Banjar (5 years or more).
+
+Memory hook: Jama = what they "jam" on paper (assessed). Hasil = what is really hasil (got). Dagh = brand on horse, Chehra = face of the soldier.
+
+Question: Under Akbar, land cropped every year was called: (a) Parauti (b) Banjar (c) Polaj (d) Chachar
+Answer: (c) Banjar had not been cropped for five years or more.
+
+## Day 34 Session 2: Heritage in the news
+
+| UNESCO list | What it covers | Newest from India |
+|---|---|---|
+| **World Heritage List** | Places | **Ancient Buddhist Site of Sarnath**, July 2026 (45th) |
+| **Intangible Heritage, Representative List** | Living practices | **Henna**, 3 December 2026, Xiamen, China (17th) |
+| **Memory of the World, International Register** | Documents and manuscripts | **Bhagavad Gita** and Bharata's **Natyashastra** manuscripts, 17 April 2025 |
+| **Memory of the World, Asia-Pacific Regional Register** | Documents of regional importance | **Mahabharata, Arthashastra** and **Rajatarangini** manuscripts, November 2026, Jakarta |
+
+| Topic | What happened | Static facts to link |
+|---|---|---|
+| **Sarnath** | Added to the **UNESCO World Heritage List** in **July 2026** (48th session, Busan); India's **45th** site. Two parts: the archaeological remains and **Chaukhandi Stupa** | First sermon; Dhamek Stupa; Lion Capital; Gupta-age Buddha images; *Dharmachakra* mudra |
+| **Piprahwa relics** | Gems linked with the 1898 find were stopped from auction in Hong Kong in May 2025 and came back to India on 30 July 2025. An exhibition opened in Delhi in January 2026 | Uttar Pradesh; found by **W.C. Peppé**; early **Brahmi** inscription on the casket, usually read as naming the Buddha's relics and the **Shakyas**; one of the places claimed as Kapilavastu |
+| **Sivagalai and early iron** | Tamil Nadu report (January 2025): iron dated to about **3345 BCE** | Tamraparni valley; urn burials. The dates are **still debated** |
+| **Keeladi** | 11th season of digging began in March 2026. ASI had asked for changes to an earlier report over dating, and the excavator refused | Vaigai river; Sivaganga district; brick structures, drains, Tamil-Brahmi on pottery |
+| **Rakhigarhi** | ASI's 2025–26 season reported eight burials at Mound 7. In June 2026 skeletons went to the Anthropological Survey of India for study | Haryana; largest Harappan site in India; the 2019 DNA study of one woman found no Steppe ancestry |
+| **Tamil-Brahmi in Egypt** | In February 2026 scholars reported about 30 Indian inscriptions in tombs in the **Valley of the Kings**, mostly Old Tamil, 1st–3rd century CE | Roman trade; *Periplus*; Muziris; Red Sea port of Berenike |
+
+- Gyan Bharatam Mission: to survey, conserve and digitise manuscripts; Ministry of Culture; Union Budget 2025–26; launched September 2025.
+- Tamil Nadu bronzes from the Smithsonian, USA: a Somaskanda and Saint Sundarar with Paravai came back in May 2026.
+- Piprahwa: found by W. C. Peppé in 1898; gems returned on 30 July 2025; exhibition opened in New Delhi on 3 January 2026.
+- Asia-Pacific register, 2024: Ramcharitmanas, Panchatantra, Sahridayaloka-Locana. 2026: Mahabharata, Arthashastra, Rajatarangini.
+- GI news reported in 2026: Pidhiya painting, Bawan Buti saree and Patharkatti craft (Bihar); Pithora (Gujarat).
+
+Memory hook: Place = World Heritage. Practice = Intangible. Paper = Memory of the World. "Place, Practice, Paper". Somaskanda = Sa + Uma + Skanda: Shiva with Uma and the child Skanda.
+
+Question: Henna, listed by UNESCO in December 2026, is on the: (a) Intangible Heritage list (b) World Heritage List (c) Memory of the World register (d) Asia-Pacific register
+Answer: (a) It is a living practice.
+
+## Day 34 Session 3: Constitution: committees and sources
+
+| Committee | Chair |
+|---|---|
+| **Drafting** | **Ambedkar** |
+| Union Powers; Union Constitution; States | Nehru |
+| Provincial Constitution; Advisory (rights, minorities, tribes) | Patel |
+| Rules; Steering | Rajendra Prasad |
+| Fundamental Rights; Minorities (sub-committees) | Kripalani; H. C. Mookerjee |
+
+| Source | Feature |
+|---|---|
+| **1935 Act** | Federal plan, governors, emergency, service commissions |
+| Britain; USA | Parliament, rule of law; rights, judicial review |
+| Ireland; Canada | Directive Principles; strong centre, residuary powers |
+| Australia; Germany; South Africa | Concurrent List; rights in Emergency; amendment |
+
+
+Memory hook: Nehru took the "Union" committees, Patel the "Provincial" one. Nehru = nation, Patel = provinces.
+
+Question: Who chaired the Provincial Constitution Committee? (a) Jawaharlal Nehru (b) B. R. Ambedkar (c) Rajendra Prasad (d) Vallabhbhai Patel
+Answer: (d) Nehru chaired Union Powers, Union Constitution and States.
+
+## Day 35: Test
+
+1. Pattadakal stands in the valley of the: (a) Tungabhadra (b) Malaprabha (c) Bhima (d) Krishna
+   Answer: (b) Pandharpur is the one on the Bhima.
+2. Raja Sansar Chand was the great patron of which school? (a) Basohli (b) Kangra (c) Golconda (d) Bikaner
+   Answer: (b) Basohli's patron was Raja Kirpal Pal.
+3. Mallikarjun Mansur belonged to which gharana? (a) Jaipur-Atrauli (b) Kirana (c) Agra (d) Gwalior
+   Answer: (a) Asked in 2026.
+4. Gyan Bharatam Mission is about: (a) Digital payments (b) Temple tourism (c) Manuscripts (d) Tribal schools
+   Answer: (c) It is under the Ministry of Culture.
+5. The Irrawaddy and Salween end in the: (a) Andaman Sea (b) South China Sea (c) Gulf of Thailand (d) Bay of Bengal
+   Answer: (a) The Chao Phraya ends in the Gulf of Thailand.
+6. The Yellow River ends in the: (a) East China Sea (b) Bohai Sea (c) South China Sea (d) Sea of Japan
+   Answer: (b) The Yangtze ends in the East China Sea.
+7. Oromia, Amhara and Tigray are regions of: (a) Kenya (b) Ethiopia (c) Sudan (d) Somalia
+   Answer: (b) Asked in 2018, 2022 and 2023.
+8. Mallorca belongs to: (a) Spain (b) Italy (c) France (d) Portugal
+   Answer: (a) Sardinia is the Italian one (2025).
+9. In the Mughal period, who looked after the royal household and karkhanas?   (a) Mir Bakshi (b) Mir Atish (c) Mir Bahr (d) Mir Saman
+   Answer: (d) Mir Bakshi = military pay; Mir Bahr = boats; Mir Atish = artillery
+10. Statements: 1. Altamgha grants are linked with Jahangir. 2. Watan jagirs were normally transferred every three or four years. Which is/are correct?   (a) 1 only (b) 2 only (c) Both (d) Neither
+   Answer: (a) Tankha jagirs were transferred; watan jagirs were hereditary
+11. Match level and officer: 1. Sarkar – Faujdar; 2. Pargana – Qanungo; 3. Village – Patwari; 4. Town – Kotwal. How many are correct?   (a) One (b) Two (c) Three (d) All four
+   Answer: (d) All four are correct
+12. *Jama* and *hasil* in Mughal records mean:   (a) assessed and collected revenue (b) cash crop and food crop (c) army and navy (d) gold and silver coins
+   Answer: (a) *Jama* = assessed; *hasil* = collected
+13. Which part of the "Maratha Military Landscapes of India" is **not** in Maharashtra?   (a) Raigad (b) Shivneri (c) Gingee (d) Salher
+   Answer: (c) Gingee is in Tamil Nadu
+14. Arrange these ports from **north to south** on the west coast: 1. Calicut 2. Chaul 3. Cambay 4. Bhatkal   (a) 3–2–4–1 (b) 2–3–4–1 (c) 3–4–2–1 (d) 3–2–1–4
+   Answer: (a) Cambay (Gujarat) → Chaul (Maharashtra) → Bhatkal (Karnataka) → Calicut (Kerala)
+15. Pattadakal and Aihole lie in the valley of the:   (a) Tungabhadra (b) Kaveri (c) Godavari (d) Malaprabha
+   Answer: (d) Hampi is the one on the Tungabhadra
+16. Which of these was/were added to the World Heritage List **after 2020**? 1. Ramappa temple 2. Rani-ki-Vav 3. Moidams 4. Champaner-Pavagadh   (a) 1 and 3 (b) 1, 2 and 3 (c) 3 only (d) 2 and 4
+   Answer: (a) Ramappa 2021, Moidams 2024; Champaner 2004, Rani-ki-Vav 2014
+17. Consider the pairs: 1. Nihal Chand – Kishangarh; 2. Nainsukh – Bundi; 3. Nisardin – Mewar. How many are correct?   (a) Only one (b) Only two (c) All three (d) None
+   Answer: (b) Nainsukh belongs to the Pahari tradition (Guler)
+18. The *Sangita Ratnakara* was written by:   (a) Matanga (b) Venkatamakhin (c) Sharngadeva (d) Purandaradasa
+   Answer: (c) Matanga wrote the *Brihaddeshi*
+19. Which Carnatic scale matches the Hindustani thaat **Todi**?   (a) Hanumatodi (b) Kharaharapriya (c) Mechakalyani (d) Shubhapantuvarali
+   Answer: (d) Hanumatodi matches **Bhairavi**
+20. Bhimsen Joshi and Gangubai Hangal belonged to the:   (a) Kirana gharana (b) Agra gharana (c) Jaipur-Atrauli gharana (d) Gwalior gharana
+   Answer: (a) Mallikarjun Mansur was Jaipur-Atrauli
+21. Which one of the following was a very important seaport in the Kakatiya kingdom ? (a) Kakinada (b) Motupalli (c) Machilipatnam (Masulipatnam) (d) Nelluru
+   Answer: (b). Machilipatnam is the better-known name, so it tempts. Motupalli is the Kakatiya port.
+22. Chaukhandi Stupa, in the news in 2026, is part of which World Heritage Site? (a) Nalanda (b) Sanchi (c) Sarnath (d) Bodh Gaya
+   Answer: (c)
+23. Early Tamil-Brahmi writing found in Egypt is best used as evidence of: (a) Tamil rule over Egypt (b) travel and trade links between south India and Roman Egypt (c) the Egyptian origin of the Brahmi script (d) the spread of Buddhism to Egypt
+   Answer: (b)
+24. Consider the pairs (Item : UNESCO list): 1\. Rajatarangini manuscript : Memory of the World, Asia-Pacific Regional Register 2\. Henna : World Heritage List 3\. Sarnath : World Heritage List. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+   Answer: (b). Henna is a living practice, so it is on the Intangible Heritage list.
+25. Which of these entered the International Register of the Memory of the World in April 2025? 1\. Bhagavad Gita 2\. Natyashastra 3\. Arthashastra 4\. Panchatantra (a) 1 and 2 only (b) 1, 2 and 3 only (c) 3 and 4 only (d) 1, 2, 3 and 4
+   Answer: (a). Arthashastra (2026) and Panchatantra (2024) are on the regional register.
+26. India enacted The Geographical Indications of Goods (Registration and Protection) Act, 1999 in order to comply with the obligations to (a) ILO (b) IMF (c) UNCTAD (d) WTO
+   Answer: (d). GI is part of the TRIPS agreement, which is under the WTO. WIPO, the usual trap, is not even in the options.
+27. Consider the pairs (Painting : State): 1\. Cheriyal : Telangana 2\. Phad : Gujarat 3\. Pithora : Odisha. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+   Answer: (a). Phad = Rajasthan. Pithora = Gujarat (and Madhya Pradesh).
+28. Which painting is known for gold foil and raised work set with glass or stones? (a) Warli (b) Thanjavur (c) Pattachitra (d) Rogan
+   Answer: (b). Mysore painting also uses gold, but its relief is finer and flatter.
+29. Who chaired the Provincial Constitution Committee?
+   Answer: Patel.
+30. Were members from the states to be elected or nominated?
+   Answer: Nominated.

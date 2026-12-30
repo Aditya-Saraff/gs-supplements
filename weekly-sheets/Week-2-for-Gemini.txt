@@ -1,0 +1,450 @@
+You are my UPSC Prelims teacher for the last 8 minutes of each 2-hour study session. Below is one week of my study material.
+
+Rules:
+1. When I send "Day X Session 1", "2" or "3", teach only that lesson: about 10 facts in short lines with the memory hook (5 minutes). Then ask 2 UPSC-style questions, one at a time, and wait for my answer.
+2. When I send "Day X Session 4", teach nothing new. Ask me to recall the day's facts, give mnemonics for what I miss, then ask 1 question from an earlier day.
+3. When I send the week's 7th day, run the test, 5 questions at a time.
+4. Use only the facts in this file. If something is not in it, say "not in your notes". Do not add facts from memory.
+5. I answer with letters. "guess" means I was not sure, so ask me that fact again later.
+6. Do not show answers before I reply. Use simple English and keep each reply short.
+7. When I send "report", list what we did, my wrong answers and my guesses in 5 lines or fewer, so I can give it to Claude.
+
+
+# WEEK 2 MATERIAL (Days 8 to 14)
+
+## Day 8 Session 1: Caves and ports of Maharashtra
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Ajanta | Maharashtra | **Waghora** gorge | Buddhist caves and paintings (2017, 2021) |
+| Ellora | Maharashtra | Hills near Aurangabad | Buddhist, Hindu and Jain caves; Kailasa temple |
+| Nasik (Pandu-lena) | Maharashtra | Godavari | Satavahana inscriptions |
+| Karle, Bhaja | Maharashtra | Western Ghats | Buddhist chaityas (Bhaja: 2023) |
+| Kanheri | Maharashtra | Mumbai | Large group of Buddhist caves |
+| Elephanta | Maharashtra | Island near Mumbai | Shiva caves |
+| Sopara | Maharashtra | West coast | Port; Ashokan edict |
+| Chaul | Maharashtra | West coast | Port (2020) |
+| Pratishthana (Paithan) | Maharashtra | Godavari | Satavahana capital |
+| Kanganahalli, Sannati | Karnataka | Bhima | "Ranyo Ashoka" portrait (2019) |
+
+
+Memory hook: Ajanta = only Buddhist. Ellora = all three religions ("E for Everyone"). Paithan and Nasik both sit on the Godavari.
+
+Question: Ajanta caves lie in the gorge of which river? (a) Godavari (b) Bhima (c) Waghora (d) Tapi
+Answer: (c) Asked in 2017 and 2021 in different forms.
+
+## Day 8 Session 2: Books and authors (2)
+
+| Book | Author and point |
+|---|---|
+| *Bandi Jiwan* | Sachindranath Sanyal. Revolutionaries' textbook |
+| *Pather Dabi* | Sarat Chandra Chattopadhyay. Banned |
+| *Philosophy of the Bomb* | Bhagwati Charan Vohra. Reply to Gandhi |
+| *Why I Am an Atheist* | Bhagat Singh |
+| *Unhappy India* | Lajpat Rai. Reply to Katherine Mayo's *Mother India* |
+| ***Songs from Prison*** | **Gandhi**. Ancient hymns put into English in Yeravada jail |
+| *The Indian Struggle* | Subhas Bose |
+| *The Discovery of India* | Nehru. Ahmednagar Fort |
+| *India Divided* | Rajendra Prasad. Against Pakistan |
+| *India Wins Freedom* | Azad |
+| *A Nation in Making* | S. N. Banerjea |
+
+
+Memory hook: Three "India" titles: Discovery = Nehru, Divided = Rajendra Prasad, Wins Freedom = Azad.
+
+Question: "Songs from Prison" contains hymns put into English by: (a) Tagore (b) Aurobindo (c) Tilak (d) Gandhi
+Answer: (d) He did it in Yeravada jail.
+
+## Day 8 Session 3: Rapid amendments (1): 4th to 38th
+
+| No. | Year | Point |
+|---|---|---|
+| 4th | 1955 | Property acquisition and compensation; wider Art 31A |
+| 7th | 1956 | 14 States and 6 UTs; Part A–D States abolished; common High Courts |
+| 9th | 1960 | Berubari; ceding territory needs an amendment |
+| 10th | 1961 | Dadra and Nagar Haveli |
+| 12th | 1962 | Goa, Daman and Diu |
+| 13th | 1962 | Nagaland, Art 371A |
+| 14th | 1962 | Puducherry |
+| 17th | 1964 | 44 more land laws into the Ninth Schedule |
+| 19th | 1966 | Election Tribunals abolished; High Courts hear election petitions |
+| 25th | 1971 | Art 31C; protects laws under Arts 39(b) and (c) |
+| 31st | 1973 | Lok Sabha seats 525 to 545 |
+| 36th | 1975 | Sikkim a State, Art 371F |
+| 38th | 1975 | Emergency and ordinances made non-justiciable |
+
+
+Memory hook: Territory run: 10 Dadra, 12 Goa, 13 Nagaland, 14 Puducherry, 36 Sikkim. "Dadra Goes North, Puts up in Sikkim".
+
+Question: Which pair is correctly matched? (a) 9th : Sikkim (b) 12th : Goa, Daman and Diu (c) 13th : Puducherry (d) 36th : Nagaland
+Answer: (b) 9th = Berubari, 13th = Nagaland, 14th = Puducherry, 36th = Sikkim.
+
+## Day 9 Session 1: Edicts and stupas: Karnataka, Andhra, Odisha
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Maski | Karnataka | Raichur district | Edict that gives the **name** Ashoka |
+| Brahmagiri | Karnataka | Chitradurga district | Ashokan minor edict |
+| Erragudi | **Andhra Pradesh** | Kurnool district | Major and minor edicts (2022) |
+| Dhauli | **Odisha** | Daya | Separate Kalinga edict; carved elephant (2022) |
+| Jaugada | **Odisha** | Rushikulya | Separate Kalinga edict (2022) |
+| Udayagiri–Khandagiri | Odisha | Bhubaneswar | **Jain** caves; Kharavela's Hathigumpha |
+| Amaravati, Dhanyakataka | Andhra Pradesh | Krishna | Great stupa (2026); Mahasanghikas (2023) |
+| Nagarjunakonda | Andhra Pradesh | Krishna | Ikshvaku capital; Buddhist centre |
+| Ghantasala | Andhra Pradesh | Krishna delta | Port (2020) |
+| Motupalli | Andhra Pradesh | East coast | Port of the Kakatiyas (2017) |
+
+
+Memory hook: Separate Kalinga edicts = Dhauli and Jaugada, both in Odisha: "D and J went to the Kalinga war". Maski gives the name (Maski = "My name is Ashoka").
+
+Question: The Ashokan edict that gives his personal name "Ashoka" is at: (a) Dhauli (b) Maski (c) Jaugada (d) Sopara
+Answer: (b) Maski is in Raichur district, Karnataka.
+
+## Day 9 Session 2: Who am I?
+
+| Clues | Answer |
+|---|---|
+| Wrote lives of **Mazzini, Garibaldi, Shivaji and Krishna**; lived in America; sat in the Central Assembly | **Lala Lajpat Rai** |
+| Secretary of the Hindu Female School (Bethune School) | **Vidyasagar** |
+| Defended the **Chauri Chaura** accused | **Madan Mohan Malaviya and Krishna Kant** |
+| Defended Aurobindo in the Alipore Case | C. R. Das |
+| Defended the INA officers | Bhulabhai Desai, Sapru, Katju, Nehru, Asaf Ali |
+| **Shah Nawaz Khan, Prem Sahgal, Gurbaksh Dhillon** | INA officers tried at the Red Fort |
+| Raised the flag at Stuttgart, 1907 | Madam Cama |
+| First Indian in the ICS, 1863 | Satyendranath Tagore |
+| Threw the bomb in the Assembly with Bhagat Singh | Batukeshwar Dutt |
+| Congress Radio, 1942 | Usha Mehta |
+
+
+Memory hook: Lajpat Rai wrote four lives: Mazzini, Garibaldi, Shivaji, Krishna. Two Italians, two Indians.
+
+Question: Who defended the accused in the Chauri Chaura case? (a) C. R. Das (b) Bhulabhai Desai (c) Madan Mohan Malaviya (d) Tej Bahadur Sapru
+Answer: (c) With Krishna Kant. C. R. Das defended Aurobindo in the Alipore case.
+
+## Day 9 Session 3: Rapid amendments (2): 40th to 89th
+
+| No. | Year | Point |
+|---|---|---|
+| 40th | 1976 | Territorial waters, continental shelf, EEZ |
+| 41st | 1976 | **State and Joint** PSC retirement age 60 to 62 (UPSC stays 65) |
+| 61st | 1989 | Voting age 21 to 18 (Art 326) |
+| 69th | 1991 | Delhi NCT, Art 239AA |
+| 76th | 1994 | Tamil Nadu 69% quota in the Ninth Schedule |
+| 77th | 1995 | Promotion quota for SC/ST, Art 16(4A) |
+| 81st | 2000 | Backlog vacancies, Art 16(4B) |
+| 84th | 2001 | Seat freeze to 2026 (now overtaken by the 107th) |
+| 85th | 2001 | Consequential seniority |
+| 89th | 2003 | Separate NCSC (Art 338) and NCST (Art 338A) |
+
+
+Memory hook: Reservation run: 77 promotion, 81 backlog, 85 seniority. "Promote, Backlog, Senior" = P-B-S, in number order.
+
+Question: The voting age was lowered from 21 to 18 by the: (a) 44th Amendment (b) 52nd Amendment (c) 61st Amendment (d) 69th Amendment
+Answer: (c) 1989, Article 326. The 69th is about Delhi.
+
+## Day 10 Session 1: Temples and towns of the far south
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Salihundam | Andhra Pradesh | Vamsadhara | Buddhist **stupas**, not rock-cut shrines (2024) |
+| Arasavalli | Andhra Pradesh | Srikakulam | Sun temple (2017) |
+| Badami, Aihole, Pattadakal | Karnataka | Malaprabha valley | Early Chalukya caves and temples (2026) |
+| Shravanabelagola | Karnataka | Hassan district | Jain centre; Chandragupta Maurya's last days |
+| Kanchipuram | Tamil Nadu | Palar basin | Pallava capital |
+| Mamallapuram | Tamil Nadu | East coast | Pallava rathas; Shore Temple |
+| Arikamedu | Puducherry | East coast | Roman trade; bead-making |
+| Puhar (Poompuhar) | Tamil Nadu | Kaveri mouth | Chola port (2023) |
+| Uraiyur | Tamil Nadu | Kaveri | Chola capital; cotton |
+| Karur | Tamil Nadu | Amaravati river | Often identified with Vanchi, the Chera capital |
+
+
+Memory hook: Salihundam = stupas, not rock-cut shrines. Arasavalli = Arka (Sun). Puhar = Pours into the sea at the Kaveri mouth.
+
+Question: Consider the pairs: 1. Arasavalli : Sun temple 2. Salihundam : rock-cut shrine 3. Uraiyur : Chola capital. How many are correct? (a) Only one (b) All three (c) None (d) Only two
+Answer: (d) Salihundam (Andhra Pradesh) is known for Buddhist stupas (2024).
+
+## Day 10 Session 2: Schools and colleges
+
+| Institution | Person |
+|---|---|
+| Calcutta Madrasa, 1781 | **Warren Hastings** |
+| Sanskrit College, Banaras, 1791 | **Jonathan Duncan** (not William Jones) |
+| Fort William College, 1800 | **Richard** Wellesley (not Arthur) |
+| Hindu Female School, 1849 | J. E. D. Bethune |
+| Deccan Education Society, 1884 | Tilak, Agarkar, Chiplunkar |
+| Sharada Sadan, 1889 | Pandita Ramabai |
+| Central Hindu College, 1898 | Annie Besant |
+| Gurukul Kangri, 1902 | Swami Shraddhanand |
+| Women's University, Poona, 1916 | D. K. Karve |
+| Banaras Hindu University, 1916 | Malaviya |
+| Jamia Millia; Kashi Vidyapeeth, 1920; 1921 | Non-Cooperation |
+| Visva-Bharati, 1921 | Tagore |
+
+
+Memory hook: Hastings = Calcutta Madrasa. Duncan = Sanskrit College, Banaras. Trap: it was not William Jones.
+
+Question: Who set up the Sanskrit College at Banaras in 1791? (a) Jonathan Duncan (b) William Jones (c) Warren Hastings (d) Richard Wellesley
+Answer: (a) Hastings set up the Calcutta Madrasa in 1781.
+
+## Day 10 Session 3: Rapid amendments (3), languages and Parts
+
+| No. | Year | Point |
+|---|---|---|
+| 93rd | 2005 | Art 15(5), quota in private institutions except minority ones |
+| 96th | 2011 | Oriya became Odia |
+| 97th | 2011 | Co-operatives: Arts 19(1)(c), 43B, Part IXB; part struck down in 2021 for lack of ratification |
+| 98th | 2012 | Art 371J, Hyderabad–Karnataka |
+| 100th | 2015 | India–Bangladesh land boundary |
+| 101st | 2016 | GST: Arts 246A, 269A, 279A |
+| 103rd | 2019 | EWS 10%: Arts 15(6), 16(6) |
+| 104th | 2019 | SC/ST seats extended to 2030; Anglo-Indian nomination ended; in force January 2020 |
+
+| Amendment | Added | Total |
+|---|---|---|
+| 21st (1967) | Sindhi | 15 |
+| 71st (1992) | **Konkani, Manipuri, Nepali** | 18 |
+| 92nd (2003) | Bodo, Dogri, Maithili, Santali | 22 |
+
+- **Parts:** IX Panchayats; IXA Municipalities; IXB Co-operatives; XVIII Emergency; XX Amendment (2024).
+
+Memory hook: 71st = "KoMaN": Konkani, Manipuri, Nepali. 92nd = BDMS: Bodo, Dogri, Maithili, Santali. 101 GST, 103 EWS.
+
+Question: Which languages were added by the 71st Amendment? (a) Bodo, Dogri, Santali (b) Sindhi, Konkani, Nepali (c) Konkani, Maithili, Dogri (d) Konkani, Manipuri, Nepali
+Answer: (d) 1992 (asked in 2024).
+
+## Day 11 Session 1: Tamil sites, and pottery in time order
+
+| Place | State today | River or area | Known for |
+|---|---|---|---|
+| Madurai | Tamil Nadu | Vaigai | Pandya capital; Sangam |
+| Keeladi | Tamil Nadu | Vaigai | Early town; in the news |
+| Korkai | Tamil Nadu | Tamraparni | Pandya port; pearls (2023) |
+| Sivagalai, Adichanallur | Tamil Nadu | Tamraparni | Urn burials; early iron dates |
+| Muziris (Pattanam) | Kerala | Periyar | Chera port (2023) |
+| Sittanavasal | Tamil Nadu | Pudukkottai | **Jain** cave and paintings (2023) |
+
+| Pottery | Approximate date | Linked with |
+|---|---|---|
+| **Ochre Coloured Pottery** (OCP) | c. 2000–1500 BCE | Upper Ganga plain; copper hoards |
+| **Black-and-Red Ware** (BRW) | Long use, from Chalcolithic to Iron Age | Ahar–Banas; later, megaliths of the south |
+| **Painted Grey Ware** (PGW) | c. 1200–600 BCE | **Later Vedic**; iron; Hastinapura |
+| **Northern Black Polished Ware** (NBPW) | c. 700–200 BCE | **Mahajanapadas to Mauryas**; second urbanisation; shiny surface |
+| Rouletted ware, amphorae | About the early centuries CE | Indian Ocean and Roman trade; Arikamedu |
+
+
+Memory hook: Pottery order O-B-P-N: "Old Bowls, Plates, New pots". Ports: Korkai = Pandya pearls, Muziris = Chera pepper, Puhar = Chola.
+
+Question: Painted Grey Ware is mainly linked with the: (a) Later Vedic period (b) Mauryan period (c) Sangam age (d) Mature Harappan period
+Answer: (a) NBPW is the one linked with the Mahajanapadas and Mauryas.
+
+## Day 11 Session 2: Commissions (1)
+
+| Name | Subject |
+|---|---|
+| Strachey; Lyall; MacDonnell, 1880; 1897; 1900 | Famine |
+| Hunter Commission, 1882 | Primary education |
+| Aitchison, 1886 | Civil service |
+| Welby, 1895 | India's expenses |
+| Fraser, 1902 | Police |
+| Raleigh, 1902 | Universities |
+| Hobhouse, 1907 | Decentralisation |
+| Islington, 1912 | Public services |
+| Sadler, 1917 | Calcutta University |
+| Hunter **Committee**, 1919 | Punjab violence |
+| Lee, 1923 | Civil service |
+| Muddiman, 1924 | Working of dyarchy |
+
+
+Memory hook: Hunter Commission 1882 = education. Welby = "well, pay" = expenses. Fraser = police. Raleigh = universities.
+
+Question: The Welby Commission of 1895 dealt with: (a) Police (b) India's expenses (c) Famine (d) Civil service
+Answer: (b) Fraser = police, Aitchison = civil service.
+
+## Day 11 Session 3: India map: wetlands, parks, ports
+
+| Topic | Answer to remember |
+|---|---|
+| Barren Island (2018) | Active volcano in the Andamans, north-east of Port Blair |
+| Wetlands (2022) | Hokera, **J&K**; Renuka, Himachal; Rudrasagar, Tripura; Sasthamkotta, **Kerala** |
+| Reservoirs (2022) | Ghataprabha, Karnataka; Gandhi Sagar and Indira Sagar, MP |
+| Salt lakes (2021) | Didwana, Kuchaman, Sargol, Khatu: Rajasthan |
+| Cauvery basin parks (2020) | Nagarhole, Sathyamangalam, Wayanad. Papikonda is on the **Godavari** |
+| Protected areas | Pakhui (Pakke), Arunachal (2018); Valley of Flowers, alpine zone (2019); **Madhav**, MP, tiger reserve since 2025 (2026) |
+| Bridges to neighbours (2026) | Maitri Setu on the Feni: **Sabroom (India)** to Ramgarh (Bangladesh); Jhulaghat and Mechi: Nepal |
+| Ports (2023) | Kamarajar: first major port run as a company; Mundra: largest private port |
+
+
+Memory hook: Hokera = J&K (H for Himalayan valley), Sasthamkotta = Kerala. Papikonda = Godavari, not Cauvery. Salt lakes = Rajasthan.
+
+Question: Which park is NOT in the Cauvery basin? (a) Nagarhole (b) Wayanad (c) Papikonda (d) Sathyamangalam
+Answer: (c) Papikonda is on the Godavari (2020).
+
+## Day 12 Session 1: Mahajanapadas (1)
+
+| Mahajanapada | Capital | Area today | River or hook |
+|---|---|---|---|
+| **Anga** | Champa | Bhagalpur, Bihar | Taken by Bimbisara |
+| **Magadha** | Rajagriha, later Pataliputra | South Bihar | Ganga, Son |
+| **Vajji** | Vaishali | North Bihar | **Republic**; a league that included the Lichchhavis |
+| **Malla** | Kushinagar and Pava | Eastern Uttar Pradesh | **Republic** |
+| **Kashi** | Varanasi | Varanasi | Ganga |
+| **Kosala** | Shravasti | Awadh, Uttar Pradesh | **Sarayu** |
+| **Vatsa** | Kaushambi | Near Prayagraj | Yamuna; King Udayana |
+| **Chedi** | Shuktimati | Bundelkhand | Ken |
+| **Kuru** | Indraprastha | Delhi, Haryana, Meerut | Yamuna |
+
+
+Memory hook: The two republics are V and M: Vajji and Malla ("Voting Members"). Vajji = Vaishali, both start with V. Kosala = Shravasti.
+
+Question: Which of these Mahajanapadas were republics? (a) Magadha and Kosala (b) Vatsa and Avanti (c) Vajji and Malla (d) Kashi and Anga
+Answer: (c) Vajji was a league that included the Lichchhavis.
+
+## Day 12 Session 2: Commissions (2), trials and cases
+
+| Name | Subject |
+|---|---|
+| Hilton-Young, 1926 | Currency; RBI |
+| **Butler**, **1927** | **Princely states** |
+| Simon, 1927 | Reform of the 1919 Act |
+| Whitley, 1929 | Labour |
+| Floud, 1938 | Bengal land revenue |
+| Sargent, 1944 | Education |
+
+| Case | Link |
+|---|---|
+| Alipore, 1908 | Barindra and Aurobindo Ghose |
+| Nasik, 1909 | Killing of Jackson; Anant Kanhere |
+| Delhi, 1914 | Bomb on Hardinge |
+| Kanpur Bolshevik, 1924 | Dange, Muzaffar Ahmad |
+| Kakori, 1925 | Bismil, Ashfaqulla, Lahiri, Roshan Singh |
+| Meerut, 1929 | Trade union leaders and communists |
+| Lahore, 1929–30 | Bhagat Singh, Sukhdev, Rajguru |
+
+
+Memory hook: Order: Alipore 08, Nasik 09, Delhi 14, Kanpur 24, Kakori 25, Meerut 29, Lahore 29–30. "All Nations Demand Kind, Kind Men's Leadership". Butler serves princes (princely states, 1927). Whitley works (labour). Floud = land that floods (Bengal land revenue).
+
+Question: The Meerut Conspiracy Case, 1929, was against: (a) Members of the HRA (b) INA officers (c) Trade union leaders and communists (d) Khilafat leaders
+Answer: (c) Kakori, 1925, was the HRA case.
+
+## Day 12 Session 3: World groupings and India basics
+
+- **Lake Turkana** (2026): Kenya, with its northern tip in Ethiopia; the world's largest desert lake.
+- **Congo Basin:** includes **Cameroon** (2023) and the world's largest tropical peatland (2024).
+- **Resources:** cobalt, DR Congo (2023); lithium, Chile; nickel, Indonesia; diamonds, Botswana (2025).
+- **Groupings:** GCC has six members, **not Iran** (2016). **NATO** excludes Austria and Serbia (2025). The **EU** excludes Switzerland and Belarus (2026). The **Organization of Turkic States** includes Azerbaijan and Uzbekistan, not Armenia (2022).
+- **Sumed pipeline** (Egypt): links the Red Sea side to the Mediterranean and carries **oil**, not gas (2024).
+- **INSTC:** India to Central Asia and Europe **via Iran** (2025).
+- **Siachen** is **north of the Nubra Valley**; Aksai Chin lies to its east (2020).
+- **Trilateral Highway:** Moreh (Manipur) to **Mae Sot** (Thailand) through Myanmar, not Chiang Mai. **BCIM corridor:** Kolkata to Kunming. The **East–West Corridor** runs from Silchar to Porbandar. (2023)
+- **Coasts, north to south:** west: Konkan, Kanara, Malabar; east: Northern Circars, Coromandel.
+- **Hills:** Mahadeo (Satpura range, MP); Kaimur (eastern Vindhyas); Mikir (Assam); Mishmi (Arunachal Pradesh); Cardamom (Kerala and Tamil Nadu).
+
+Memory hook: GCC = six Arab states, not Iran. INSTC = via Iran. Siachen = north of Nubra.
+
+Question: Which country is NOT a member of the GCC? (a) Oman (b) Iran (c) Kuwait (d) Bahrain
+Answer: (b) Asked in 2016.
+
+## Day 13 Session 1: Mahajanapadas (2) and ancient ports
+
+| Mahajanapada | Capital | Area today | River or hook |
+|---|---|---|---|
+| **Panchala** | Ahichchhatra (north), Kampilya (south) | Bareilly and Farrukhabad | Ganga divides it |
+| **Matsya** | Viratanagara | Jaipur, Rajasthan | Bairat |
+| **Surasena** | Mathura | Mathura | Yamuna |
+| **Avanti** | Ujjayini (north), Mahishmati (south) | Malwa, Madhya Pradesh | Shipra, **Narmada** |
+| **Assaka (Asmaka)** | Potana | Telangana–Maharashtra | **Godavari**; the southern one |
+| **Gandhara** | Taxila | Rawalpindi–Peshawar | Indus; learning |
+| **Kamboja** | Rajapura (sources differ) | North-west frontier | Horses |
+
+| Port | Where | Note |
+|---|---|---|
+| **Bharukachchha (Barygaza)** | Bharuch, Gujarat | Mouth of the **Narmada** |
+
+
+Memory hook: Assaka is the only southern one and it is on the Godavari. Avanti = Narmada, never Mahanadi.
+
+Question: Which Mahajanapada lay on the Godavari? (a) Avanti (b) Assaka (c) Chedi (d) Matsya
+Answer: (b) Also spelt Asmaka. UPSC used this in 2025.
+
+## Day 13 Session 2: Old words UPSC likes
+
+| Word | Meaning |
+|---|---|
+| ***Aurang*** | **Warehouse or weaving centre** |
+| ***Banian*** | Indian agent of the Company or its officers |
+| ***Mirasidar*** | Revenue payer to the State with hereditary rights |
+| *Gomasta* | Paid agent who checked weavers |
+| *Dadni* | Advance to weavers |
+| *Dastak* | Duty-free pass |
+| *Tinkathia* | Indigo on 3 of 20 *kathas* |
+| *Kamiauti* | Debt bondage (Bihar) |
+| *Bargadar*, *adhiar* | Sharecropper |
+| *Bakasht* | Land taken by the zamindar for unpaid rent |
+| *Khuntkatti* | Munda joint land right |
+| *Patni* | Sub-zamindari in Bengal |
+| *Taccavi* | Government farm loan |
+
+
+Memory hook: Aurang = where weavers' goods are arranged (warehouse). Banian = the Company's Indian agent. Mirasidar = miras (inheritance).
+
+Question: In colonial records, "aurang" meant: (a) A warehouse or weaving centre (b) A land tax (c) A village headman (d) A type of cloth
+Answer: (a) Banian = agent; mirasidar = hereditary revenue payer.
+
+## Day 13 Session 3: Centre–State commissions
+
+| Body | Year | Remember |
+|---|---|---|
+| First ARC | 1966 | Morarji Desai, then K. Hanumanthaiah; Inter-State Council under Art 263 |
+| Rajamannar (Tamil Nadu) | 1969 | Abolish All India Services; repeal Arts 356 and 357 |
+| Anandpur Sahib Resolution | 1973 | Union keeps only defence, foreign affairs, communications, currency |
+| West Bengal Memorandum | 1977 | Replace "Union" with "Federation"; repeal Arts 356 and 357 |
+| **Sarkaria** | 1983 | Strong Centre; rare use of Art 356; permanent Inter-State Council |
+| Punchhi | 2007 | Fixed tenure for Governors |
+
+- **Sarkaria:** the Governor should be an eminent person from **outside the State**, a **detached figure** with no recent active politics (2019).
+- The **Inter-State Council** is constitutional (Art 263). **Zonal Councils** are statutory (1956 Act). The **National Security Council** is executive. (2025)
+- **Western Ghats:** the *Madhav* Gadgil and Kasturirangan reports on the Western Ghats (2016) are different from the *V.N.* Gadgil Committee (Panchayats). Kasturirangan also chaired the draft education policy committee.
+
+Memory hook: Sarkaria = Strong Centre (S–S). Rajamannar = Repeal and Remove (Art 356, All India Services). Punchhi = fixed tenure for Governors.
+
+Question: "The Governor should be a detached figure from outside the State" was recommended by the: (a) Sarkaria Commission (b) First ARC (c) Rajamannar Committee (d) Punchhi Commission
+Answer: (a) Asked in 2019.
+
+## Day 14: Test
+
+1. The Butler Committee of 1927 was about: (a) Labour (b) Dyarchy (c) Education (d) Relations with princely states
+   Answer: (d) Whitley was the one on labour.
+2. Article 31C came in through the: (a) 17th Amendment (b) 31st Amendment (c) 38th Amendment (d) 25th Amendment
+   Answer: (d) 1971. It protects laws made under Articles 39(b) and (c).
+3. The 89th Amendment, 2003: (a) Created separate Commissions for SCs and STs (b) Added the EWS quota (c) Froze Lok Sabha seats (d) Lowered the voting age
+   Answer: (a) NCSC under Article 338 and NCST under 338A.
+4. Part IXA of the Constitution deals with: (a) Panchayats (b) Municipalities (c) Co-operatives (d) Emergency
+   Answer: (b) Panchayats = IX, Co-operatives = IXB, Emergency = XVIII.
+5. Which wetland is in Kerala? (a) Hokera (b) Sasthamkotta (c) Renuka (d) Rudrasagar
+   Answer: (b) Hokera = J&K, Renuka = Himachal Pradesh, Rudrasagar = Tripura (2022).
+6. Siachen Glacier lies: (a) East of Aksai Chin (b) South of Leh (c) North of the Nubra Valley (d) West of Gilgit
+   Answer: (c) Asked in 2020.
+7. Which body is statutory, not constitutional? (a) Inter-State Council (b) Finance Commission (c) Zonal Councils (d) GST Council
+   Answer: (c) They come from the 1956 Act (2025).
+8. Consider these pairs: 1. Jaugada : Odisha 2. Erragudi : Karnataka 3. Kalsi : Uttarakhand 4. Sopara : Gujarat. How many are correct? (a) One (b) Two (c) Three (d) Four
+   Answer: (b) – Erragudi is in Andhra Pradesh; Sopara is in Maharashtra
+9. Which site is correctly matched with its river? (a) Kaushambi : Ganga (b) Pratishthana : Krishna (c) Madurai : Vaigai (d) Ujjayini : Narmada
+   Answer: (c) – Kaushambi: Yamuna; Pratishthana: Godavari; Ujjayini: Shipra
+10. Which is the usual time order in the Ganga plain? (a) PGW, OCP, NBPW (b) OCP, NBPW, PGW (c) NBPW, PGW, OCP (d) OCP, PGW, NBPW
+   Answer: (d)
+11. With reference to ancient India (600–322 BC), consider the following pairs : Territorial region : River flowing in the region I. Asmaka : Godavari II. Kamboja : Vipas III. Avanti : Mahanadi IV. Kosala : Sarayu How many of the pairs given above are correctly matched? (a) Only one (b) Only two (c) Only three (d) All the four
+   Answer: (b). Asmaka–Godavari and Kosala–Sarayu are right. Vipas is the Beas, in Punjab, not in Kamboja. Avanti has the Narmada, not the Mahanadi.
+12. With reference to the period of Gupta dynasty in ancient India, the towns Ghantasala, Kadura and Chaul were well known as (a) ports handling foreign trade (b) capitals of powerful kingdoms (c) places of exquisite stone art and architecture (d) important Buddhist pilgrimage centres
+   Answer: (a). Chaul is on the west coast; Ghantasala and Kadura are on the Andhra coast.
+13. Which Mahajanapada lay on the Godavari, south of the Vindhyas? (a) Chedi (b) Assaka (c) Avanti (d) Matsya
+   Answer: (b). It is also written Asmaka. UPSC used this fact in 2025.
+14. Consider the pairs (Mahajanapada : Capital): 1\. Vatsa : Kaushambi 2\. Kosala : Vaishali 3\. Vajji : Shravasti. How many are correct? (a) Only one (b) Only two (c) All three (d) None
+   Answer: (a). The last two are swapped. Kosala = Shravasti; Vajji = Vaishali.
+15. The ancient port Barygaza stood near the mouth of the (a) Godavari (b) Krishna (c) Periyar (d) Narmada
+   Answer: (d). Barygaza = Bharukachchha = Bharuch, Gujarat.
+16. Which pair is wrong: Welby – expenses; Butler – labour; Aitchison – civil service; Floud – land revenue?
+   Answer: Butler (princely states).
+17. Match: *Gita Rahasya*, *Unhappy India*, *Bandi Jiwan*, *India Divided* with Sanyal, Prasad, Tilak, Lajpat Rai.
+   Answer: Tilak, Lajpat Rai, Sanyal, Prasad.
+18. Which word means a hereditary revenue payer: *aurang*, *mirasidar*, *banian*, *gomasta*?
+   Answer: *Mirasidar*.

@@ -1,0 +1,506 @@
+You are my UPSC Prelims teacher for the last 8 minutes of each 2-hour study session. Below is one week of my study material.
+
+Rules:
+1. When I send "Day X Session 1", "2" or "3", teach only that lesson: about 10 facts in short lines with the memory hook (5 minutes). Then ask 2 UPSC-style questions, one at a time, and wait for my answer.
+2. When I send "Day X Session 4", teach nothing new. Ask me to recall the day's facts, give mnemonics for what I miss, then ask 1 question from an earlier day.
+3. When I send the week's 7th day, run the test, 5 questions at a time.
+4. Use only the facts in this file. If something is not in it, say "not in your notes". Do not add facts from memory.
+5. I answer with letters. "guess" means I was not sure, so ask me that fact again later.
+6. Do not show answers before I reply. Use simple English and keep each reply short.
+7. When I send "report", list what we did, my wrong answers and my guesses in 5 lines or fewer, so I can give it to Claude.
+
+
+# WEEK 4 MATERIAL (Days 22 to 28)
+
+## Day 22 Session 1: Hand gestures and parts of a stupa
+
+| Mudra | What the hands do | Meaning |
+|---|---|---|
+| **Bhumisparsha** | Seated; right hand **touches the earth** | Calls the earth as witness: **enlightenment** at Bodh Gaya |
+| **Dhyana** | Both hands rest in the lap | Meditation |
+| **Dharmachakra** | Both hands at the chest, fingers form a **wheel** | **First sermon** at Sarnath |
+| **Abhaya** | Right hand raised, palm outward | "Do not fear": protection |
+| **Varada** | Hand lowered, palm outward | Giving, blessing |
+| **Vitarka** | Raised hand, thumb touches a finger | Teaching, explaining |
+| Anjali | Palms joined | Greeting, respect; shown by worshippers and Bodhisattvas |
+
+| Part | Meaning |
+|---|---|
+| *Medhi* | Raised base or terrace |
+| *Pradakshina-patha* | Path for walking round it |
+| *Vedika* / *torana* | Railing / gateway |
+| ***Anda*** | The **dome** |
+| ***Harmika*** | Square railing **on top of the dome** |
+| *Yashti* and *chhatra* | Central pole and **umbrellas** |
+
+- Sarnath Lion Capital: four lions on a round slab with four wheels and four animals (elephant, bull, horse, lion).
+
+Memory hook: Do them with your own hand. Bhumi = touch the earth. Abhaya = hand up, "stop, no fear". Varada = hand down, giving. Anda = egg (the dome). Harmika = the little fence that sits on the egg. Chhatra = umbrella on top.
+
+Question: Bhumisparsha mudra stands for the Buddha's: (a) First sermon (b) Birth (c) Enlightenment (d) Death
+Answer: (c) First sermon is Dharmachakra.
+
+## Day 22 Session 2: Modern painting, buildings and writers
+
+| Painting | Remember |
+|---|---|
+| Company style; Kalighat | Indian painters, British buyers; bazaar art that mocked the rich *babu* |
+| **Raja Ravi Varma** | Travancore; Indian epics in European oil style; cheap prints |
+| **Abanindranath Tagore** | **Bengal School**, with **E. B. Havell**; *Bharat Mata*, 1905; Mughal, Ajanta and Japanese influence |
+| **Nandalal Bose** | Santiniketan; ***Haripura* posters**, 1938; pictures in the Constitution |
+| Gaganendranath; Jamini Roy | Cartoons, cubism; folk style |
+| Amrita Sher-Gil | Village life; Paris training |
+| **Progressive Artists' Group, 1947** | Bombay; Souza, Raza, Husain, Ara; against both academic style and Bengal School |
+
+| Building | Style or architect |
+|---|---|
+| Victoria Terminus; Madras High Court | Gothic; Indo-Saracenic |
+| New Delhi | **Lutyens and Baker**, 1931 |
+| Victoria Memorial; Gateway of India | Emerson; Wittet, 1924 |
+
+| Writer | Point |
+|---|---|
+| **Premchand** | First Progressive Writers' meeting, Lucknow **1936** |
+| Bharatendu; Subramania Bharati | Hindi; Tamil patriotic poems |
+| Fakir Mohan Senapati; Kumaran Asan | Odia, *Chha Mana Atha Guntha*, land-grabbing; Malayalam, caste reform |
+| Lakshminath Bezbaroa; Narmad | Assamese, *O Mur Apunar Desh*; Gujarati, reform |
+
+
+Memory hook: Bharat Mata = Abanindranath. Haripura posters = Nandalal Bose. Progressive Artists' Group = 1947, Bombay. Premchand = Progressive Writers, Lucknow 1936 (P and P). New Delhi = Lutyens and Baker.
+
+Question: The Haripura posters of 1938 were by: (a) Raja Ravi Varma (b) Abanindranath Tagore (c) Nandalal Bose (d) Jamini Roy
+Answer: (c) He also did the pictures in the Constitution.
+
+## Day 22 Session 3: Economic committees (1)
+
+| Committee | Subject |
+|---|---|
+| **R.N. Malhotra** (1993) | Insurance reforms; set up by the **Government**, before IRDAI existed (2026) |
+| **L.C. Gupta** (1996–98) | Derivatives trading; **SEBI** (2026) |
+| **Urjit Patel** (2014) | Monetary policy framework: **CPI** target and MPC; RBI (2026) |
+| **Y.H. Malegam** (2010–11) | Microfinance; RBI (2026) |
+| Narasimham I (1991) and II (1998) | Banking reforms: lower SLR/CRR; stronger capital, mergers, NPAs |
+| S.H. Khan (1998) | DFIs and banks; universal banking |
+| Ghosh (1992) | Bank frauds and malpractices |
+| Padmanabhan (1995) | Bank inspection and supervision |
+| Saraf (1994) | Technology in banking |
+| Tarapore (1997, 2006) | Capital account convertibility |
+
+
+Memory hook: Malhotra = insurance ("Mal" is insured). Malegam = Microfinance (M–M). L.C. Gupta = derivatives, SEBI. Tarapore = "tar across" borders, capital account.
+
+Question: Which committee is correctly matched? (a) R.N. Malhotra : microfinance (b) L.C. Gupta : insurance (c) Y.H. Malegam : derivatives (d) Urjit Patel : monetary policy framework
+Answer: (d) Malhotra = insurance, Gupta = derivatives, Malegam = microfinance (2026).
+
+## Day 23 Session 1: Bodhisattvas and early symbols
+
+| Name | Sign | Idea |
+|---|---|---|
+| **Avalokiteshvara** (Padmapani, Lokeshvara) | **Lotus** | Compassion (2017, 2018) |
+| **Manjushri** | **Sword and book** | Wisdom |
+| **Vajrapani** | **Thunderbolt** (*vajra*) | Power; protector of the Buddha |
+| **Maitreya** | Water pot; often a small stupa in the headdress | **Future Buddha** (2018) |
+| Samantabhadra | Elephant | Practice and good vows |
+| Kshitigarbha | Staff and jewel | Helps beings in hell |
+
+| Symbol | Stands for |
+|---|---|
+| Lotus, bull, elephant | Birth (the elephant is his mother's dream) |
+| Horse | Leaving home |
+| Bodhi tree, empty throne | Enlightenment |
+| Wheel | First sermon |
+| Stupa | Death (Mahaparinirvana) |
+| Footprints | Presence of the Buddha |
+
+
+Memory hook: Padma = lotus, so Padmapani holds a lotus. Vajra = thunderbolt, so Vajrapani holds one. Manjushri = sword cuts ignorance, book gives wisdom.
+
+Question: Which Bodhisattva is the "future Buddha"? (a) Manjushri (b) Maitreya (c) Samantabhadra (d) Vajrapani
+Answer: (b) Asked in 2018.
+
+## Day 23 Session 2: Music, dance, stage, film
+
+| Music, dance, stage, film | Remember |
+|---|---|
+| **Gandharva Mahavidyalaya** | **V. D. Paluskar, Lahore, 1901** (asked in **2025**) |
+| Bhatkhande | Ten *thaats*; Lucknow college, 1926 |
+| ***Jana Gana Mana*** | Sung 27 Dec 1911; English version at **Madanapalle**, 1919 (asked in **2021**) |
+| *Sare Jahan Se Achha* | Iqbal, 1904 |
+| Kerala Kalamandalam; Kalakshetra | Kathakali, Vallathol, 1930; Bharatanatyam, Rukmini Devi, 1936 |
+| *Vande Mataram* | Bankim; sung at Congress, 1896 |
+| **Dramatic Performances Act, 1876** | To control plays like *Nil Darpan* |
+| **IPTA, 1943** | Left theatre; *Nabanna*, on the Bengal famine |
+| *Raja Harishchandra*; *Alam Ara* | First film, Phalke 1913; first talkie, 1931 |
+
+
+Memory hook: Madanapalle = the anthem was translated there, not written. Paluskar = Lahore first.
+
+Question: The first Gandharva Mahavidyalaya was set up in 1901 at: (a) Lahore (b) Bombay (c) Lucknow (d) Pune
+Answer: (a) By V. D. Paluskar (2025).
+
+## Day 23 Session 3: Economic committees (2), CPI and WPI
+
+| Committee | Subject |
+|---|---|
+| Raghuram Rajan (2008) | Financial sector reforms |
+| FSLRC, B.N. Srikrishna (2011) | Rewriting financial sector laws |
+| Nachiket Mor (2013) | Financial inclusion; payments banks |
+| P.J. Nayak (2014) | Governance of public sector banks |
+| Bimal Jalan (2018) | RBI's Economic Capital Framework |
+| N.K. Singh (2016) | FRBM review: debt at **60% of GDP** (Centre 40, States 20) (2018) |
+| Raja Chelliah (1991) | Tax reforms |
+| Vijay Kelkar (2002) | Direct and indirect taxes |
+| Parthasarathi Shome (2013) | Tax administration (TARC) |
+| K.N. Raj (1972) | Tax on agricultural holdings |
+
+- **CPI and WPI** (2020): the RBI targets **CPI**, not WPI. WPI **excludes services**. Food has a higher weight in CPI.
+
+Memory hook: Nachiket = Neighbourhood banking (inclusion). Nayak = governance of Nationalised banks. Jalan = RBI's Jar of capital (ECF).
+
+Question: The P.J. Nayak Committee, 2014, dealt with: (a) Tax reforms (b) Financial inclusion (c) Governance of public sector banks (d) Farm taxation
+Answer: (c) Nachiket Mor = financial inclusion, K.N. Raj = tax on agricultural holdings.
+
+## Day 24 Session 1: Temple styles and main caves
+
+| Feature | Nagara (north) | Dravida (south) | Vesara (Deccan) |
+|---|---|---|---|
+| Area | Himalaya to Vindhya | Krishna river to Kanyakumari | Between Vindhya and Krishna |
+| Tower | **Shikhara**, curved | **Vimana**, stepped pyramid | Mix of both |
+| Top | Round ribbed **amalaka**, then *kalasha* | Dome-like cap, called *shikhara* | Varies |
+| Gateway | Usually no big gateway | **Gopuram** | Usually no very tall gopuram |
+| Boundary wall | Usually absent | Usually present | Varies |
+| Water tank | Not a regular part | Common inside the complex | Stepped tanks at some sites |
+| Base | High platform (*jagati*) | Usually lower, moulded base | Star-shaped in many Hoysala temples |
+| Examples | Khajuraho, Konark, Deogarh | Mahabalipuram, Thanjavur | Later Chalukya temples; often Hoysala too (~) |
+
+| Caves | State | Religion | Patron or period | Point |
+|---|---|---|---|---|
+| **Barabar** | Bihar | **Ajivika** | Ashoka | Oldest surviving rock-cut caves in India; mirror-like polish. **Lomas Rishi** has a carved, hut-like doorway |
+| Nagarjuni | Bihar | Ajivika | Dasharatha, Ashoka's grandson | Near Barabar |
+| **Ajanta** | Maharashtra | **Only Buddhist** | Satavahana and Vakataka ages | Paintings |
+| Badami | Karnataka | Hindu and Jain | Early Chalukya | Cave 3: Vishnu |
+| **Ellora** | Maharashtra | **Buddhist, Hindu, Jain** | About 6th–10th century | **Kailasa** (Cave 16), cut from one rock, linked with the **Rashtrakuta** king Krishna I |
+
+
+Memory hook: "Shikhara" shrinks as you go south: whole tower in the north, only the top cap in the south. Two Udayagiris: MP = Hindu (Varaha), Odisha = Jain (Kharavela). "Odisha = Other faith, Jain".
+
+Question: In a Dravida temple, the whole tower over the sanctum is called: (a) Shikhara (b) Gopuram (c) Vimana (d) Amalaka
+Answer: (c) Gopuram stands over the gateway.
+
+## Day 24 Session 2: Princely states
+
+| Fact | Detail |
+|---|---|
+| Size | 550+ states; about two-fifths of the land. British agent = **Resident** |
+| **Chamber of Princes** | **1921**; for rulers; advice only |
+| **States' People's Conference** | Bombay, **Dec 1927**; Balwantrai Mehta, Manilal Kothari; for people; **Nehru** president **1939** |
+| ***Praja Mandal*** | People's body inside a state |
+
+| State | Remember |
+|---|---|
+| **Baroda** | **Sayajirao III**; compulsory primary schooling, 1906 |
+| **Mysore** | Representative Assembly **1881**; Dewan **Visvesvaraya** |
+| **Travancore** | Temple Entry **1936**; Dewan C. P. Ramaswami Iyer; Punnapra–Vayalar 1946 |
+| **Rajkot** | *Satyagraha* 1938–39; Dewan Virawala |
+| **Kashmir** | Sheikh Abdullah; **Quit Kashmir 1946** |
+| Hyderabad; Rajasthan | Swami Ramanand Tirtha; Jai Narain Vyas, Hiralal Shastri |
+| Mewar | **Bijolia** peasants; **Vijay Singh Pathik** |
+| Dhenkanal; Punjab states | **Baji Rout**, 1938; Sewa Singh Thikriwala |
+
+
+Memory hook: Chamber of Princes 1921 = for rulers. States' People's Conference 1927 = for people. Butler 1927 = for the British.
+
+Question: The Chamber of Princes was set up in: (a) 1909 (b) 1935 (c) 1927 (d) 1921
+Answer: (d) It could only advise.
+
+## Day 24 Session 3: Poverty estimation
+
+| Who | Year | Key point |
+|---|---|---|
+| Dadabhai Naoroji | 1901 | First estimate; ₹16–35 per head per year |
+| Planning Commission group | 1962 | ₹20 rural and ₹25 urban per head per **month** |
+| Dandekar and Rath | 1971 | Calorie-based expenditure, using NSS data |
+| Y.K. Alagh | 1979 | Separate rural and urban calorie norms |
+| **Lakdawala** | 1993 | **State-specific** lines, updated by CPI-IW and CPI-AL |
+| **Tendulkar** | 2009 | Dropped the calorie anchor; one common basket; added health and education |
+| **Rangarajan** | 2014 | Separate rural and urban baskets; ₹972 rural, ₹1,407 urban a month; 29.5% poor |
+
+- State poverty lines differ because **price levels differ** between States (2019).
+- Tendulkar lines for 2011–12: ₹816 rural and ₹1,000 urban a month.
+- World Bank line is now **$3.00 a day (2021 PPP)**, earlier $2.15 (2017 PPP). India fell from 27.1% (2011–12) to **5.3% (2022–23)**.
+
+Memory hook: L-T-R in time: Lakdawala 1993 (Local, State lines) → Tendulkar 2009 (Together, one basket) → Rangarajan 2014 (Rural and urban apart).
+
+Question: Which committee gave State-specific poverty lines? (a) Alagh (b) Lakdawala (c) Tendulkar (d) Rangarajan
+Answer: (b) 1993, updated with CPI-IW and CPI-AL.
+
+## Day 25 Session 1: Tower shapes, Nagara schools, Sun and Yogini temples
+
+| Type | How it looks | Where |
+|---|---|---|
+| **Latina / Rekha-prasada** | One simple tower, square base, curving inward | Early temples, Odisha |
+| **Shekhari** | Many small towers clinging to the main tower | Khajuraho |
+| **Bhumija** | Rows of tiny towers between flat vertical bands | Malwa and nearby Deccan (Udayeshvara temple, Udaypur, MP; Paramara) |
+| **Phamsana** | Low, broad, straight slabs like a pyramid | Often over halls (Konark's jagamohana) |
+| **Valabhi** | Wagon-vault roof on a rectangular base | Teli ka Mandir, Gwalior |
+
+| School | Dynasty | Key temples | Special point |
+|---|---|---|---|
+| **Odisha** | Bhauma-Kara, Somavamshi, **Eastern Ganga** | Mukteshvara, Rajarani, **Lingaraja** (Bhubaneswar); Jagannath (Puri); **Konark** | Outside richly carved, inside plain |
+| **Khajuraho** | **Chandela** | Kandariya Mahadeva, Lakshmana | High platform; both Hindu and Jain temples |
+| **Gujarat–Rajasthan** | **Solanki (Chaulukya)** | **Modhera** Sun temple; Dilwara (Mount Abu) | Stepped tank; fine marble at Dilwara (Jain) |
+| **Bengal** | **Malla** rulers | Bishnupur | Brick and **terracotta**; curved hut-like roofs |
+| **Kashmir** | **Karkota** | **Martand** Sun temple (Lalitaditya) | Courtyard with pillars; sloping roof |
+
+| Temple | State | Linked with |
+|---|---|---|
+| **Katarmal** | Uttarakhand | Katyuri rulers |
+| **Suryanar Koil** | Tamil Nadu | Chola period |
+
+- Circular Yogini temples: Morena and Bhedaghat (MP), Hirapur and Ranipur-Jharial (Odisha). So none is "the only circular temple in India" (2021).
+
+Memory hook: Shekhari = many shikharas climbing on one (Khajuraho). Valabhi = wagon roof (Teli ka Mandir). Bishnupur = Bengal, brick, terracotta. Sun temples K-M-M-A-K-S: Konark, Modhera, Martand, Arasavalli, Katarmal, Suryanar Koil. "King Makes Many Armies Keep Shining".
+
+Question: Consider the pairs: 1. Khajuraho : Chandela 2. Martand : Karkota 3. Modhera : Eastern Ganga. How many are correct? (a) Only two (b) Only one (c) All three (d) None
+Answer: (a) Modhera is Solanki. Eastern Ganga built Konark.
+
+## Day 25 Session 2: Who lived when, and did they overlap? (1)
+
+| Century | Rulers | Saints and thinkers | Visitors and invaders |
+|---|---|---|---|
+| **11th** | Mahmud of Ghazni, Rajendra I, Bhoja Paramara | Ramanuja (~) | Al-Biruni |
+| **12th** | Kulottunga I, Prithviraj III, Vishnuvardhana | Ramanuja, Basava | Muhammad Ghori |
+| **13th** | Iltutmish, Razia, Balban | Madhva, Jnaneshwar, Namdev, Baba Farid | Chinggis Khan at the Indus (1221); Marco Polo |
+| **14th** | Alauddin, Muhammad bin Tughlaq, Firoz; Harihara and Bukka | Nizamuddin Auliya, **Lal Ded** | Ibn Battuta; Timur (1398) |
+| **15th** | Deva Raya II, Zain-ul-Abidin, Rana Kumbha | Nund Rishi, Kabir, **Ravidas** (~), Shankaradeva, Nanak | Conti, Razzaq, Nikitin; Vasco da Gama (1498) |
+| **16th** | Krishnadevaraya, Babur, Sher Shah, Akbar | Nanak, Chaitanya, Vallabha, Mirabai, Surdas, **Dadu**, Tulsidas, Eknath | Paes, Nuniz, Fitch |
+| **17th** | Jahangir, Shah Jahan, Aurangzeb, Shivaji | Sirhindi, Miyan Mir, Tukaram, Ramdas | Hawkins, Roe, Bernier, Tavernier, Manucci |
+
+| Pair | Answer | Reason |
+|---|---|---|
+| Chinggis Khan and Iltutmish | **Yes** | He reached the Indus in 1221 [PYQ 2021-P] |
+| Timur and Muhammad bin Tughlaq | **No** | Timur came in 1398 under Nasiruddin Mahmud Tughlaq [PYQ 2021-P] |
+| Vasco da Gama's arrival and Deva Raya II | **No** | He came in 1498; Deva Raya II died in 1446 [PYQ 2021-P] |
+| Nimbarka and Akbar | **No** | Nimbarka is much earlier [PYQ 2019-P] |
+
+
+Memory hook: Timur 1398 came long after Muhammad bin Tughlaq. Vasco 1498 came long after Deva Raya II (died 1446). 98 and 98 are both "too late". Fix one anchor in each century: 11 Mahmud, 12 Ghori, 13 Iltutmish, 14 Tughlaq, 15 Deva Raya II, 16 Akbar, 17 Shivaji. Hang the saints on it.
+
+Question: Chinggis Khan reached the Indus during the reign of: (a) Iltutmish (b) Balban (c) Alauddin Khalji (d) Muhammad bin Tughlaq
+Answer: (a) It was in 1221.
+
+## Day 25 Session 3: Straits (1)
+
+| Strait | Connects | Separates |
+|---|---|---|
+| Hormuz | Persian Gulf and Gulf of Oman | Iran and Oman/UAE |
+| Bab-el-Mandeb | Red Sea and Gulf of Aden | Yemen and Djibouti/Eritrea |
+| Bosporus | Black Sea and Sea of Marmara | European and Asian Turkey |
+| Dardanelles | Sea of Marmara and Aegean Sea | European and Asian Turkey |
+| Kerch | Black Sea and Sea of Azov | Crimea and Russia (Taman) |
+| Gibraltar | Atlantic and Mediterranean | Spain and Morocco |
+| Dover | English Channel and North Sea | UK and France |
+| Bering | Arctic and Pacific | Russia and Alaska |
+| Malacca | Andaman Sea and South China Sea | Malay Peninsula and Sumatra |
+
+
+Memory hook: Black Sea to Mediterranean: Bosporus first, then Dardanelles (B before D). Kerch opens to Azov.
+
+Question: The Kerch Strait connects the Black Sea with the: (a) Sea of Azov (b) Sea of Marmara (c) Aegean Sea (d) Caspian Sea
+Answer: (a) Marmara is reached by the Bosporus.
+
+## Day 26 Session 1: Karnataka temple cluster
+
+| Site | Temple | Style / fact |
+|---|---|---|
+| **Aihole** | **Huchimalligudi** | **Nagara** tower [PYQ 2026-P] |
+| Aihole | **Durga temple** | Rounded back (apsidal plan) but a Nagara tower. The name comes from *durg* (fort), not the goddess |
+| Aihole | **Lad Khan** | Early hall-type temple; later named after a man who stayed there |
+| **Badami** | **Malegitti Shivalaya** | **Dravida** [PYQ 2026-P] |
+| Badami | Cave temples | Rock-cut; Hindu and Jain |
+| **Pattadakal** | **Virupaksha** | **Dravida** [PYQ 2026-P]; built by Queen **Lokamahadevi** for Vikramaditya II's victory over the Pallavas |
+| Pattadakal | Sangameshvara, Mallikarjuna | **Dravida** |
+| Pattadakal | Galaganatha, Jambulinga, Kadasiddheshvara, Kashi Vishvanatha | **Nagara** |
+| Pattadakal | **Papanatha** | **Mixed** |
+
+
+Memory hook: "V-S-M go South": Virupaksha, Sangameshvara, Mallikarjuna at Pattadakal are Dravida. Papanatha = mixed.
+
+Question: Which of these temples has a NAGARA tower? (a) Virupaksha, Pattadakal (b) Malegitti Shivalaya, Badami (c) Mallikarjuna, Pattadakal (d) Huchimalligudi, Aihole
+Answer: (d) Asked in 2026. Location does not decide style.
+
+## Day 26 Session 2: Did they overlap? (2) and three saints
+
+| Pair | Answer | Reason |
+|---|---|---|
+| Kabir and Shaikh Ahmad Sirhindi | **No** | Sirhindi was born in 1564 [PYQ 2019-P] |
+| Guru Nanak and Babur | **Yes** | Nanak's hymns mention Babur's invasion |
+| Chaitanya and Krishnadevaraya | **Yes** | Early 16th century |
+| Chaitanya and Shankaradeva | **Yes** | Both taught Vaishnava bhakti in the east |
+| Dadu and Akbar | **Yes** | Tradition says they met at Fatehpur Sikri, about 1585 |
+| Tulsidas and Jahangir | **Yes** | Tulsidas died about 1623 |
+| Tukaram and Shivaji | **Yes** | Tukaram died about 1649–50 |
+| Lal Ded and Zain-ul-Abidin | **No** | Lal Ded died about 1392; he ruled from 1420 |
+| Amir Khusrau and Ibn Battuta in Delhi | **No** | Khusrau died in 1325; Battuta reached Delhi in the 1330s |
+| Thomas Roe and Akbar | **No** | Roe came in 1615, under Jahangir |
+
+- Lal Ded: 14th-century Kashmir, verses called vakhs. Ravidas: Banaras, "Begampura". Dadu Dayal (1544–1603): Rajasthan, nirguna.
+
+Memory hook: Begampura = be-gham = no sorrow = Ravidas. Thomas Roe = Jahangir (1615), not Akbar.
+
+Question: The idea of "Begampura", a city without sorrow, comes from: (a) Tulsidas (b) Dadu Dayal (c) Ravidas (d) Lal Ded
+Answer: (c) Ravidas was a nirguna saint of Banaras.
+
+## Day 26 Session 3: Straits (2) and the Andaman channels
+
+| Strait | Connects | Separates |
+|---|---|---|
+| Sunda | Java Sea and Indian Ocean | Sumatra and Java |
+| Lombok | Bali Sea and Indian Ocean | Bali and Lombok |
+| Makassar | Celebes Sea and Java Sea | Borneo and Sulawesi |
+| Torres | Arafura Sea and Coral Sea | Australia and New Guinea |
+| Cook | Tasman Sea and South Pacific | North and South Island, New Zealand |
+| Bass | Indian Ocean side and Tasman Sea | Australia and Tasmania |
+| Palk | Bay of Bengal and Gulf of Mannar | India and Sri Lanka |
+| Magellan | Atlantic and Pacific | South America and Tierra del Fuego |
+
+- **Around the Andamans:** the **Ten Degree Channel** separates Andaman from Nicobar. The **Six Degree (Great) Channel** separates Great Nicobar from Sumatra.
+
+Memory hook: From west to east: Malacca, Sunda, Lombok, Makassar. Ten Degree splits Andaman and Nicobar; Six Degree splits Great Nicobar and Sumatra.
+
+Question: The Sunda Strait separates: (a) Bali and Lombok (b) Borneo and Sulawesi (c) Sumatra and Java (d) Australia and Tasmania
+Answer: (c) Lombok Strait = Bali and Lombok, Makassar = Borneo and Sulawesi, Bass = Australia and Tasmania.
+
+## Day 27 Session 1: Old name, present name
+
+| Old name | Present place | State | Linked with |
+|---|---|---|---|
+| **Bhilsa** | Vidisha | Madhya Pradesh | Raided by Alauddin before he became Sultan [PYQ 2020-P] |
+| **Dwarasamudra** | Halebidu | **Karnataka** | Hoysalas [PYQ 2020-P] |
+| **Girinagar** | Junagadh (Girnar) | Gujarat | Ashoka, Rudradaman inscriptions [PYQ 2020-P] |
+| **Sthanesvara** | Thanesar | **Haryana** | Harsha's family [PYQ 2020-P] |
+| **Manyakheta** | Malkhed | Karnataka | Rashtrakutas |
+| **Vatapi** | Badami | Karnataka | Early Western Chalukyas |
+| **Kalyani** | Basavakalyan | Karnataka | Later Western Chalukyas |
+| **Devagiri** | Daulatabad | Maharashtra | Yadavas |
+
+| Old name | Present place | State | Linked with |
+|---|---|---|---|
+| **Orugallu** | Warangal | Telangana | Kakatiyas |
+| **Anhilwada** | Patan | Gujarat | Solankis |
+| **Dhara** | Dhar | Madhya Pradesh | Paramaras |
+| **Tripuri** | Near Jabalpur | Madhya Pradesh | Kalachuris |
+| **Mahodaya** | Kannauj | Uttar Pradesh | Pratiharas |
+| **Kalinganagara** | Mukhalingam | Andhra Pradesh | Eastern Gangas |
+| **Lakhnauti** | Gaur | West Bengal | Bengal Sultans |
+| **Gulbarga** | Kalaburagi | Karnataka | First Bahmani capital |
+
+
+Memory hook: Dwarasamudra = Halebidu = Karnataka. Sthanesvara = Thanesar = Haryana. UPSC swaps both with a neighbour State. Orugallu → Warangal sounds alike. Anhilwada Patan is in Gujarat, not Rajasthan. Mahodaya = "great rise" = Kannauj.
+
+Question: Which pair is correctly matched? (a) Girinagar : Gujarat (b) Dwarasamudra : Maharashtra (c) Sthanesvara : Uttar Pradesh (d) Devagiri : Telangana
+Answer: (a) Dwarasamudra = Karnataka, Sthanesvara = Haryana, Devagiri = Maharashtra.
+
+## Day 27 Session 2: Before the Mughals, and Mughal painters
+
+| Tradition | Remember |
+|---|---|
+| **Ajanta** | Bodhisattva Padmapani [PYQ 2017-P] |
+| **Pala** | Buddhist manuscripts on **palm leaf** |
+| **Western Indian (Jain)** | *Kalpasutra*; the "projecting eye" |
+| **Mandu** | *Nimatnama* (book of recipes) |
+| **Lepakshi** (AP) | Vijayanagara wall paintings |
+
+| Ruler | Works and artists |
+|---|---|
+| **Akbar** | *Tutinama, Hamzanama, Razmnama*; Basawan, Daswanth |
+| **Jahangir** | Shift from illustrated books to **albums and single portraits** [PYQ 2019-P]. **Mansur**: birds and animals. **Abul Hasan**: title Nadir-uz-Zaman. **Bishandas**: portraits |
+| **Shah Jahan** | *Padshahnama*; rich, formal court scenes |
+
+
+Memory hook: Akbar = books, Jahangir = albums and nature, Shah Jahan = rich court scenes. Mansur = animals and birds.
+
+Question: Under which emperor did painting shift from illustrated books to albums and single portraits? (a) Jahangir (b) Babur (c) Akbar (d) Aurangzeb
+Answer: (a) Asked in 2019.
+
+## Day 27 Session 3: Mountains, deserts, currents and borders
+
+- **Andes** (2025): Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile, Argentina. **Not Brazil or Paraguay.** Highest peak: Aconcagua (Argentina).
+- **Highest peaks:** Denali (North America), Elbrus (Europe, in the Caucasus), Mont Blanc (Alps), Aoraki (New Zealand).
+- **Ural Mountains and River, Caspian, Caucasus, Black Sea, Bosporus:** the Europe–Asia line.
+- **Atlas:** Morocco, Algeria, Tunisia. **Hindu Kush:** Afghanistan and Pakistan. **Tian Shan and Pamir:** Central Asia.
+- **Fold mountains:** Alps, Andes, Appalachians, Himalaya. **Block mountain:** Vosges, which is in **France**, not Central Asia. (2024)
+- **Deserts:** Gobi (Mongolia, China); Taklamakan (Xinjiang); Atacama (Chile, Peru); Kalahari (Botswana, Namibia, South Africa); Namib (Namibia); Patagonian (Argentina); Great Victoria, Great Sandy, Gibson, Simpson (Australia).
+- **Cold currents:** Canary, Benguela, California, Peru (Humboldt), Oyashio, West Australian. **Warm:** Gulf Stream, North Atlantic Drift, Kuroshio, Agulhas. The **Somali Current** reverses with the monsoon.
+- **Longest border between two countries:** Canada and the USA, counting Alaska, about 8,891 km (2024).
+- **Ukraine** has 7 neighbours: Belarus, Russia, Poland, Slovakia, Hungary, Romania, Moldova. **Not Bulgaria, Czechia, Latvia or Lithuania** (2023).
+- **Afghanistan** has 6: Pakistan, Iran, Turkmenistan, Uzbekistan, Tajikistan, China. **Not Azerbaijan or Kyrgyzstan** (2022).
+- **Central Asian five:** Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan.
+- **Horn of Africa ("SEED"):** Somalia, Ethiopia, Eritrea, Djibouti.
+- **Borneo** is shared by Indonesia, Malaysia and Brunei. **New Guinea** is shared by Indonesia and Papua New Guinea.
+
+Memory hook: Andes = seven, not Brazil or Paraguay. Vosges = block mountain in France. Horn of Africa = SEED: Somalia, Ethiopia, Eritrea, Djibouti.
+
+Question: Through which country do the Andes NOT pass? (a) Paraguay (b) Bolivia (c) Venezuela (d) Argentina
+Answer: (a) Brazil is also out (2025).
+
+## Day 28: Test
+
+1. In a stupa, the harmika is the: (a) Gateway (b) Dome (c) Walking path (d) Square railing on top of the dome
+   Answer: (d) Gateway = torana; dome = anda; path = pradakshina-patha.
+2. Which cave group contains Buddhist, Hindu AND Jain caves? (a) Ellora (b) Ajanta (c) Barabar (d) Elephanta
+   Answer: (a) Ajanta is only Buddhist, Barabar was for the Ajivikas, Elephanta is Shaiva.
+3. Which of these is NOT a Sun temple? (a) Katarmal (b) Omkareshwar (c) Modhera (d) Arasavalli
+   Answer: (b) Omkareshwar is a Shiva jyotirlinga on the Narmada (2017).
+4. Tripuri, capital of the Kalachuris, was near: (a) Ujjain (b) Warangal (c) Patan (d) Jabalpur
+   Answer: (d) Jabalpur is in Madhya Pradesh. Congress also met at Tripuri in 1939.
+5. Which writer is linked with the first Progressive Writers' meeting, Lucknow, 1936? (a) Subramania Bharati (b) Premchand (c) Kumaran Asan (d) Narmad
+   Answer: (b) The others are poets: Bharati (Tamil), Asan (Malayalam), Narmad (Gujarati).
+6. Which visitor came in the 11th century? (a) Ibn Battuta (b) Nikitin (c) Bernier (d) Al-Biruni
+   Answer: (d) Battuta 14th, Nikitin 15th, Bernier 17th.
+7. Capital account convertibility was studied by the: (a) Tarapore Committee (b) Ghosh Committee (c) Saraf Committee (d) Padmanabhan Committee
+   Answer: (a) In 1997 and 2006.
+8. Consider: 1. RBI targets WPI. 2. WPI excludes services. Which is/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2
+   Answer: (b) RBI targets CPI (2020).
+9. Poverty lines differ between States mainly because of different: (a) Population size (b) Literacy (c) Tax rates (d) Price levels
+   Answer: (d) Asked in 2019.
+10. Bab-el-Mandeb connects the Red Sea with the: (a) Persian Gulf (b) Mediterranean Sea (c) Gulf of Oman (d) Gulf of Aden
+   Answer: (d) Between Yemen and Djibouti/Eritrea.
+11. The Ten Degree Channel separates: (a) Great Nicobar and Sumatra (b) Andaman and Nicobar (c) India and Sri Lanka (d) Minicoy and Maldives
+   Answer: (b) The Six Degree Channel is the one near Sumatra.
+12. Which country does NOT share a border with Afghanistan? (a) China (b) Tajikistan (c) Uzbekistan (d) Kyrgyzstan
+   Answer: (d) Asked in 2022. Azerbaijan does not either.
+13. The *Bhumisparsha* mudra of the Buddha stands for: (a) his enlightenment (b) his first sermon (c) protection from fear (d) his death
+   Answer: (a)
+14. A Bodhisattva shown with a sword and a book is: (a) Vajrapani (b) Manjushri (c) Maitreya (d) Avalokiteshvara
+   Answer: (b)
+15. In a stupa, the *harmika* is: (a) the gateway (b) the path for walking round (c) the square railing on top of the dome (d) the raised base
+   Answer: (c)
+16. Consider these statements about caves: 1. Barabar caves were given to the Ajivikas. 2. Ajanta has Buddhist, Hindu and Jain caves. 3. Udayagiri–Khandagiri caves in Odisha are Jain. Which are correct? (a) 1 and 2 only (b) 2 and 3 only (c) 1 and 3 only (d) 1, 2 and 3
+   Answer: (c) – Ajanta is only Buddhist; Ellora has all three
+17. Consider these statements: 1. A Nagara temple usually has a curved tower. 2. A gopuram is a typical part of a Dravida temple. 3. A Panchayatana temple has five storeys. Which are correct? (a) 1 and 2 only (b) 1 only (c) 2 and 3 only (d) 1, 2 and 3
+   Answer: (a) – Panchayatana means one main and four smaller shrines
+18. In which mudra does the Buddha call the earth to witness his enlightenment? (a) Dharmachakra (b) Abhaya (c) Bhumisparsha (d) Vitarka
+   Answer: (c). Bhumi = earth; sparsha = touch.
+19. Consider the statements: 1\. In Abhaya mudra the palm faces outward and the hand is raised. 2\. In Varada mudra both hands rest in the lap. 3\. Dharmachakra mudra is linked with Sarnath. Which are correct? (a) 1 and 2 only (b) 2 and 3 only (c) 1 and 3 only (d) 1, 2 and 3
+   Answer: (c). Both hands in the lap is Dhyana mudra.
+20. Which of these have a Dravida-style tower? 1. Galaganatha, Pattadakal; 2. Mallikarjuna, Pattadakal; 3. Malegitti Shivalaya, Badami; 4. Jambulinga, Pattadakal.   (a) 1 and 4 (b) 2 and 3 (c) 2, 3 and 4 (d) 1, 2 and 3
+   Answer: (b) Galaganatha and Jambulinga are Nagara
+21. Consider the pairs: 1. Modhera Sun temple – Solanki; 2. Martand Sun temple – Karkota; 3. Konark Sun temple – Chandela. How many are correct?   (a) Only one (b) Only two (c) All three (d) None
+   Answer: (b) Konark is Eastern Ganga, not Chandela
+22. "Bhumija", "Shekhari" and "Phamsana" are:   (a) land grants (b) ragas (c) merchant guilds (d) forms of temple tower or roof
+   Answer: (d) All three describe tower or roof forms
+23. Statements: 1. In a Dravida temple, *shikhara* means the entire tower over the sanctum. 2. A *sandhara* temple has an inner path around the sanctum. Which is/are correct?   (a) 1 only (b) 2 only (c) Both (d) Neither
+   Answer: (b) In the south, *shikhara* is only the top cap
+24. The Meguti temple at Aihole is important because it:   (a) is the oldest Buddhist temple (b) was built by the Hoysalas (c) has Ravikirti's inscription on Pulakeshin II (d) is a Yogini temple
+   Answer: (c) It is a Jain temple; the inscription is of 634
+25. Consider the pairs: 1. Manyakheta – Karnataka; 2. Devagiri – Telangana; 3. Tripuri – Madhya Pradesh; 4. Anhilwada – Rajasthan. Which are correct?   (a) 1 and 3 (b) 1 and 2 (c) 2 and 4 (d) 1, 3 and 4
+   Answer: (a) Devagiri is in Maharashtra; Anhilwada (Patan) is in Gujarat
+26. Which pairs lived at the same time for some years? 1. Dadu Dayal – Akbar; 2. Tukaram – Shivaji; 3. Lal Ded – Akbar.   (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) 1, 2 and 3
+   Answer: (b) Lal Ded died about 1392
+27. Arrange these visitors by time of arrival: 1. Abdur Razzaq 2. Ibn Battuta 3. Thomas Roe 4. Domingo Paes   (a) 2–1–4–3 (b) 1–2–4–3 (c) 2–4–1–3 (d) 2–1–3–4
+   Answer: (a) Battuta 1330s → Razzaq 1443 → Paes about 1520 → Roe 1615
+28. The idea of "Begampura", a city without sorrow, is linked with:   (a) Tulsidas (b) Eknath (c) Ravidas (d) Vallabha
+   Answer: (c) It is a famous hymn of Ravidas
+29. With reference to the history of India, consider the following pairs : Famous Place — Present State 1\. Bhilsa — Madhya Pradesh 2\. Dwarasamudra — Maharashtra 3\. Girinagar — Gujarat 4\. Sthanesvara — Uttar Pradesh Which of the pairs given above are correctly matched ? (a) 1 and 3 only (b) 1 and 4 only (c) 2 and 3 only (d) 2 and 4 only
+   Answer: (a). Dwarasamudra is in Karnataka and Sthanesvara is in Haryana.
